@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0412-fizz-buzz) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 ## String
 |  |
 | ------- |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
@@ -78,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0191-number-of-1-bits) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
