@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kadhiravan — Problem Solving Portfolio</title>
+  <meta name="description" content="A personal portfolio of solved LeetCode problems in Python and C by KADHIRAVANEG." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.10.0/styles/github.min.css" id="hljs-theme-light" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.10.0/styles/github-dark.min.css" id="hljs-theme-dark" disabled />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" id="brand-reset">KADHIRAVANEG</a>
+      <nav class="header-nav">
+        <a href="#index" class="nav-link">Solutions</a>
+        <a href="https://github.com/KADHIRAVANEG/Problem-Solveing" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Clean, Restrained Portfolio Intro -->
+    <section class="intro">
+      <div class="intro-kicker"><span class="live-dot"></span> THE PRACTICE ARCHIVE <span class="kicker-line"></span> PYTHON / C</div>
+      <h1 class="intro-title">A growing record of <em>thinking in code.</em></h1>
+      <p class="intro-lead">
+        Solved problems, each with its prompt and source code. Explore the archive by topic, difficulty, or language.
+      </p>
+      <a class="hero-link" href="#index">Explore solutions <span aria-hidden="true">↗</span></a>
+
+      <dl class="metrics-strip">
+        <div class="metric-item">
+          <dt>Solved</dt>
+          <dd id="stat-total">0</dd>
+        </div>
+        <div class="metric-item">
+          <dt>Easy</dt>
+          <dd id="stat-easy">0</dd>
+        </div>
+        <div class="metric-item">
+          <dt>Medium</dt>
+          <dd id="stat-medium">0</dd>
+        </div>
+        <div class="metric-item">
+          <dt>Hard</dt>
+          <dd id="stat-hard">0</dd>
+        </div>
+        <div class="metric-item">
+          <dt>Topics</dt>
+          <dd id="stat-topics">0</dd>
+        </div>
+        <div class="metric-item">
+          <dt>Languages</dt>
+          <dd id="stat-langs">—</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Minimal Filter Bar & Clean Problem Ledger -->
+    <div class="section-heading"><span>01 / THE ARCHIVE</span><p>Every solution, one place.</p></div>
+    <section class="index-section" id="index" aria-label="Solved Problems">
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Filter by problem name, number, or topic..."
+            autocomplete="off"
+            aria-label="Filter problems"
+          />
+          <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+        </div>
+
+        <div class="filter-group">
+          <select id="difficulty-filter" aria-label="Filter by difficulty">
+            <option value="ALL">All difficulties</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+
+          <select id="topic-filter" aria-label="Filter by topic">
+            <option value="ALL">All topics</option>
+          </select>
+
+          <select id="language-filter" aria-label="Filter by language">
+            <option value="ALL">All languages</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="results-count" id="results-count" aria-live="polite"></p>
+
+      <div class="ledger-wrap">
+        <table class="ledger" id="problems-table">
+          <thead>
+            <tr>
+              <th class="col-num">#</th>
+              <th class="col-name">Problem</th>
+              <th class="col-topics">Topics</th>
+              <th class="col-lang">Language</th>
+              <th class="col-diff">Difficulty</th>
+            </tr>
+          </thead>
+          <tbody id="problems-tbody"></tbody>
+        </table>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No problems match your current filters.</p>
+          <button type="button" class="btn-reset" id="reset-btn">Clear filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>KADHIRAVANEG — Problem-Solveing</span>
+      <span id="footer-count">0 problems indexed</span>
+    </div>
+  </footer>
+
+  <!-- On-Demand Problem & Solution Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+  <div class="modal" id="problem-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-header">
+      <div class="modal-title-group">
+        <span class="modal-num" id="modal-num">#1</span>
+        <h2 class="modal-title" id="modal-title">Problem Title</h2>
+        <span class="diff-text" id="modal-diff">Easy</span>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-nav" id="prev-btn" aria-label="Previous problem">Prev</button>
+        <button type="button" class="btn-nav" id="next-btn" aria-label="Next problem">Next</button>
+        <a class="btn-nav" id="modal-lc-link" href="#" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <a class="btn-nav" id="modal-gh-link" href="#" target="_blank" rel="noopener noreferrer">Source</a>
+        <button type="button" class="btn-close" id="modal-close" aria-label="Close">Close</button>
+      </div>
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-statement">
+        <div class="modal-topics" id="modal-topics"></div>
+        <div class="statement-prose" id="modal-statement"></div>
+      </div>
+
+      <div class="modal-code-pane">
+        <div class="code-bar">
+          <div class="code-tabs" id="modal-code-tabs"></div>
+          <div class="code-meta">
+            <span id="modal-lines">0 lines</span>
+            <button type="button" class="btn-copy" id="copy-btn">Copy code</button>
+          </div>
+        </div>
+        <div class="code-wrap">
+          <pre><code id="modal-code" class="hljs"></code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.10.0/highlight.min.js"></script>
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

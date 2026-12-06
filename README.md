@@ -1,4 +1,13 @@
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+
+## Problem solving website
+
+The portfolio website lives in [`docs/`](docs/). Its problem list, descriptions, topics, and source code are generated from the solution folders and this README by [`scripts/build_site.py`](scripts/build_site.py).
+
+The [GitHub Pages workflow](.github/workflows/pages.yml) checks the generated content on pull requests. When changes reach `main`, it rebuilds the content and deploys the website automatically. You do not need to edit `docs/data/problems.json` when adding a solution.
+
+To enable the first deployment, open **Settings → Pages** in this repository and select **GitHub Actions** as the build and deployment source. To preview locally, run `python3 scripts/build_site.py` and then `python3 -m http.server 8000 --directory docs`.
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Linked List

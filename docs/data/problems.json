@@ -1,0 +1,981 @@
+{
+  "meta": {
+    "repoOwner": "KADHIRAVANEG",
+    "repoName": "Problem-Solveing",
+    "repoUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing",
+    "total": 35,
+    "difficulties": {
+      "Easy": 32,
+      "Medium": 3,
+      "Hard": 0
+    },
+    "languages": {
+      "Python": 34,
+      "C": 1
+    },
+    "topics": {
+      "Array": 15,
+      "Math": 14,
+      "Simulation": 6,
+      "String": 6,
+      "Bit Manipulation": 5,
+      "Hash Table": 4,
+      "Prefix Sum": 4,
+      "Two Pointers": 3,
+      "Recursion": 2,
+      "Binary Search": 1,
+      "Bracket Sequences": 1,
+      "Divide and Conquer": 1,
+      "Dynamic Programming": 1,
+      "Floyd's Cycle Finding Algorithm": 1,
+      "Linked List": 1,
+      "Matrix": 1,
+      "Number Theory": 1,
+      "Sorting": 1,
+      "Stack": 1
+    },
+    "generatedAt": "2026-12-06T13:04:30Z"
+  },
+  "problems": [
+    {
+      "id": 1,
+      "paddedId": "0001",
+      "slug": "0001-two-sum",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Array"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0001-two-sum",
+      "statementHtml": "<p>You are given an array of integers <code>nums</code>&nbsp;and an integer <code>target</code>, return <em>indices of the two numbers such that they add up to <code>target</code></em>.</p>\n\n<p>You may assume that each input would have <strong><em>exactly</em> one solution</strong>, and you may not use the <em>same</em> element twice.</p>\n\n<p>You can return the answer in any order.</p>\n\n<p>&nbsp;</p>\n<p><strong>Example 1:</strong></p>\n\n<p><strong>Input:</strong> <code>nums = [2,7,11,15], target = 9</code></p>\n\n<p><strong>Output:</strong> <code>[0,1]</code></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The sum of <code>nums[0]</code> and <code>nums[1]</code> is <code>2 + 7 = 9</code>, which equals the target. Therefore, the indices <code>[0, 1]</code> are returned.</p>\n\n<p><strong>Example 2:</strong></p>\n\n<p><strong>Input:</strong> <code>nums = [3,2,4], target = 6</code></p>\n\n<p><strong>Output:</strong> <code>[1,2]</code></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The sum of <code>nums[1]</code> and <code>nums[2]</code> is <code>2 + 4 = 6</code>, which equals the target. Therefore, the indices <code>[1, 2]</code> are returned.</p>\n\n<p><strong>Example 3:</strong></p>\n\n<p><strong>Input:</strong> <code>nums = [3,3], target = 6</code></p>\n\n<p><strong>Output:</strong> <code>[0,1]</code></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The sum of <code>nums[0]</code> and <code>nums[1]</code> is <code>3 + 3 = 6</code>, which equals the target. Therefore, the indices <code>[0, 1]</code> are returned.</p>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>2 &lt;= nums.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n\t<li><code>-10<sup>9</sup> &lt;= target &lt;= 10<sup>9</sup></code></li>\n\t<li><strong>Only one valid answer exists.</strong></li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow-up:&nbsp;</strong>Can you come up with an algorithm that is less than <code>O(n<sup>2</sup>)</code><font face=\"monospace\">&nbsp;</font>time complexity?",
+      "solutions": [
+        {
+          "filename": "0001-two-sum.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def twoSum(self, nums, target):\n        for i in range(len(nums)):\n            for j in range(i+1,len(nums)):\n                a=nums[i]+nums[j]\n                if target == a:\n                    return [i,j]",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0001-two-sum/0001-two-sum.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 2,
+      "paddedId": "0002",
+      "slug": "0002-add-two-numbers",
+      "title": "Add Two Numbers",
+      "difficulty": "Medium",
+      "topics": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0002-add-two-numbers",
+      "statementHtml": "<p>You are given two <strong>non-empty</strong> linked lists representing two non-negative integers. The digits are stored in <strong>reverse order</strong>, and each of their nodes contains a single digit. Add the two numbers and return the sum&nbsp;as a linked list.</p>\n\n<p>You may assume the two numbers do not contain any leading zero, except the number 0 itself.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/10/02/addtwonumber1.jpg\" style=\"width: 483px; height: 342px;\" />\n<pre>\n<strong>Input:</strong> l1 = [2,4,3], l2 = [5,6,4]\n<strong>Output:</strong> [7,0,8]\n<strong>Explanation:</strong> 342 + 465 = 807.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> l1 = [0], l2 = [0]\n<strong>Output:</strong> [0]\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> l1 = [9,9,9,9,9,9,9], l2 = [9,9,9,9]\n<strong>Output:</strong> [8,9,9,9,0,0,0,1]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li>The number of nodes in each linked list is in the range <code>[1, 100]</code>.</li>\n\t<li><code>0 &lt;= Node.val &lt;= 9</code></li>\n\t<li>It is guaranteed that the list represents a number that does not have leading zeros.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0002-add-two-numbers.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution(object):\n    def addTwoNumbers(self, l1, l2):\n        head = ListNode()\n        current = head\n        carry = 0\n        while (l1 != None or l2 != None or carry != 0):\n            l1_value = l1.val if l1 else 0\n            l2_value = l2.val if l2 else 0\n            total = l1_value + l2_value + carry\n            current.next = ListNode(total % 10)\n            carry = total // 10\n            l1 = l1.next if l1 else None\n            l2 = l2.next if l2 else None\n            current = current.next\n        return head.next",
+          "lines": 20,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0002-add-two-numbers/0002-add-two-numbers.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 7,
+      "paddedId": "0007",
+      "slug": "0007-reverse-integer",
+      "title": "Reverse Integer",
+      "difficulty": "Medium",
+      "topics": [],
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-integer",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0007-reverse-integer",
+      "statementHtml": "<p>Given a signed 32-bit integer <code>x</code>, return <code>x</code><em> with its digits reversed</em>. If reversing <code>x</code> causes the value to go outside the signed 32-bit integer range <code>[-2<sup>31</sup>, 2<sup>31</sup> - 1]</code>, then return <code>0</code>.</p>\n\n<p><strong>Assume the environment does not allow you to store 64-bit integers (signed or unsigned).</strong></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> x = 123\n<strong>Output:</strong> 321\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> x = -123\n<strong>Output:</strong> -321\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> x = 120\n<strong>Output:</strong> 21\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>-2<sup>31</sup> &lt;= x &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0007-reverse-integer.c",
+          "language": "C",
+          "highlightLang": "c",
+          "code": "int reverse(int x) {\n        int rev = 0;\n            while (x != 0) {\n                    int pop = x % 10;\n                            x /= 10;\n                                    if (rev > INT_MAX / 10 || (rev == INT_MAX / 10 && pop > 7)) return 0;\n                                            if (rev < INT_MIN / 10 || (rev == INT_MIN / 10 && pop < -8)) return 0;\n                                                    rev = rev * 10 + pop;\n                                                        }\n                                                            return rev;\n                                                            }",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0007-reverse-integer/0007-reverse-integer.c"
+        }
+      ],
+      "languages": [
+        "C"
+      ]
+    },
+    {
+      "id": 9,
+      "paddedId": "0009",
+      "slug": "0009-palindrome-number",
+      "title": "Palindrome Number",
+      "difficulty": "Easy",
+      "topics": [],
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0009-palindrome-number",
+      "statementHtml": "<p>Given an integer <code>x</code>, return <code>true</code> if <code>x</code> is a <span data-keyword=\"palindrome-integer\"><strong>palindrome</strong></span>, and <code>false</code> otherwise.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> x = 121\n<strong>Output:</strong> true\n<strong>Explanation:</strong> 121 reads as 121 from left to right and from right to left.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> x = -121\n<strong>Output:</strong> false\n<strong>Explanation:</strong> From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> x = 10\n<strong>Output:</strong> false\n<strong>Explanation:</strong> Reads 01 from right to left. Therefore it is not a palindrome.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>-2<sup>31</sup>&nbsp;&lt;= x &lt;= 2<sup>31</sup>&nbsp;- 1</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> Could you solve it without converting the integer to a string?",
+      "solutions": [
+        {
+          "filename": "0009-palindrome-number.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isPalindrome(self, x):\n            y =str(x)[::-1]\n            if y == str(x):\n                return True\n            else :\n                return False",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0009-palindrome-number/0009-palindrome-number.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 13,
+      "paddedId": "0013",
+      "slug": "0013-roman-to-integer",
+      "title": "Roman to Integer",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Hash Table",
+        "String"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0013-roman-to-integer",
+      "statementHtml": "<p>Roman numerals are represented by seven different symbols:&nbsp;<code>I</code>, <code>V</code>, <code>X</code>, <code>L</code>, <code>C</code>, <code>D</code> and <code>M</code>.</p>\n\n<pre>\n<strong>Symbol</strong>       <strong>Value</strong>\nI             1\nV             5\nX             10\nL             50\nC             100\nD             500\nM             1000</pre>\n\n<p>For example,&nbsp;<code>2</code> is written as <code>II</code>&nbsp;in Roman numeral, just two ones added together. <code>12</code> is written as&nbsp;<code>XII</code>, which is simply <code>X + II</code>. The number <code>27</code> is written as <code>XXVII</code>, which is <code>XX + V + II</code>.</p>\n\n<p>Roman numerals are usually written largest to smallest from left to right. However, the numeral for four is not <code>IIII</code>. Instead, the number four is written as <code>IV</code>. Because the one is before the five we subtract it making four. The same principle applies to the number nine, which is written as <code>IX</code>. There are six instances where subtraction is used:</p>\n\n<ul>\n\t<li><code>I</code> can be placed before <code>V</code> (5) and <code>X</code> (10) to make 4 and 9.&nbsp;</li>\n\t<li><code>X</code> can be placed before <code>L</code> (50) and <code>C</code> (100) to make 40 and 90.&nbsp;</li>\n\t<li><code>C</code> can be placed before <code>D</code> (500) and <code>M</code> (1000) to make 400 and 900.</li>\n</ul>\n\n<p>Given a roman numeral, convert it to an integer.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;III&quot;\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> III = 3.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;LVIII&quot;\n<strong>Output:</strong> 58\n<strong>Explanation:</strong> L = 50, V= 5, III = 3.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;MCMXCIV&quot;\n<strong>Output:</strong> 1994\n<strong>Explanation:</strong> M = 1000, CM = 900, XC = 90 and IV = 4.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 15</code></li>\n\t<li><code>s</code> contains only&nbsp;the characters <code>(&#39;I&#39;, &#39;V&#39;, &#39;X&#39;, &#39;L&#39;, &#39;C&#39;, &#39;D&#39;, &#39;M&#39;)</code>.</li>\n\t<li>It is <strong>guaranteed</strong>&nbsp;that <code>s</code> is a valid roman numeral in the range <code>[1, 3999]</code>.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0013-roman-to-integer.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def romanToInt(self, s):\n        t={\n        \"I\"  :  1,\n        \"V\"  :  5,\n        \"X\"  :  10,\n        \"L\"  :  50,\n        \"C\"  : 100,\n        \"D\" : 500,\n        \"M\"  : 1000\n        }\n        n = 0\n        s = s.replace(\"IV\", \"IIII\").replace(\"IX\", \"VIIII\")\n        s = s.replace(\"XL\", \"XXXX\").replace(\"XC\", \"LXXXX\")\n        s = s.replace(\"CD\", \"CCCC\").replace(\"CM\", \"DCCCC\")\n\n\n        for i in s:\n            n+=t[i]\n        return n",
+          "lines": 20,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0013-roman-to-integer/0013-roman-to-integer.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 20,
+      "paddedId": "0020",
+      "slug": "0020-valid-parentheses",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0020-valid-parentheses",
+      "statementHtml": "<p>Given a string <code>s</code> containing just the characters <code>&#39;(&#39;</code>, <code>&#39;)&#39;</code>, <code>&#39;{&#39;</code>, <code>&#39;}&#39;</code>, <code>&#39;[&#39;</code> and <code>&#39;]&#39;</code>, determine if the input string is valid.</p>\n\n<p>An input string is valid if:</p>\n\n<ol>\n\t<li>Open brackets must be closed by the same type of brackets.</li>\n\t<li>Open brackets must be closed in the correct order.</li>\n\t<li>Every close bracket has a corresponding open bracket of the same type.</li>\n</ol>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;()&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;()[]{}&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;(]&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n</div>\n\n<p><strong class=\"example\">Example 4:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;([])&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n</div>\n\n<p><strong class=\"example\">Example 5:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;([)]&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>s</code> consists of parentheses only <code>&#39;()[]{}&#39;</code>.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0020-valid-parentheses.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isValid(self, s):\n        stack = []\n        hash = {')': '(', ']': '[', '}': '{'}\n        \n        for char in s:\n            if char in hash:\n                if stack and stack[-1] == hash[char]:\n                    stack.pop() \n                else:\n                    return False  \n            else:\n                stack.append(char)\n        \n        return not stack",
+          "lines": 15,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0020-valid-parentheses/0020-valid-parentheses.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 121,
+      "paddedId": "0121",
+      "slug": "0121-best-time-to-buy-and-sell-stock",
+      "title": "Best Time to Buy and Sell Stock",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0121-best-time-to-buy-and-sell-stock",
+      "statementHtml": "<p>You are given an array <code>prices</code> where <code>prices[i]</code> is the price of a given stock on the <code>i<sup>th</sup></code> day.</p>\n\n<p>You want to maximize your profit by choosing a <strong>single day</strong> to buy one stock and choosing a <strong>different day in the future</strong> to sell that stock.</p>\n\n<p>Return <em>the maximum profit you can achieve from this transaction</em>. If you cannot achieve any profit, return <code>0</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> prices = [7,1,5,3,6,4]\n<strong>Output:</strong> 5\n<strong>Explanation:</strong> Buy on day 2 (price = 1) and sell on day 5 (price = 6), profit = 6-1 = 5.\nNote that buying on day 2 and selling on day 1 is not allowed because you must buy before you sell.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> prices = [7,6,4,3,1]\n<strong>Output:</strong> 0\n<strong>Explanation:</strong> In this case, no transactions are done and the max profit = 0.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= prices.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= prices[i] &lt;= 10<sup>4</sup></code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0121-best-time-to-buy-and-sell-stock.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def maxProfit(self, prices):\n        min_pric=float('inf')\n        max_prof=0\n\n        for i in prices:\n            min_pric=min(min_pric,i)\n            max_prof=max(max_prof,i-min_pric)\n        return max_prof",
+          "lines": 9,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 136,
+      "paddedId": "0136",
+      "slug": "0136-single-number",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/single-number",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0136-single-number",
+      "statementHtml": "<p>Given a <strong>non-empty</strong>&nbsp;array of integers <code>nums</code>, every element appears <em>twice</em> except for one. Find that single one.</p>\n\n<p>You must&nbsp;implement a solution with a linear runtime complexity and use&nbsp;only constant&nbsp;extra space.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [2,2,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [4,1,2,1,2]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">4</span></p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 3 * 10<sup>4</sup></code></li>\n\t<li><code>-3 * 10<sup>4</sup> &lt;= nums[i] &lt;= 3 * 10<sup>4</sup></code></li>\n\t<li>Each element in the array appears twice except for one element which appears only once.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0136-single-number.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def singleNumber(self, nums):\n        return 2 * sum(set(nums)) - sum(nums)",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0136-single-number/0136-single-number.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 191,
+      "paddedId": "0191",
+      "slug": "0191-number-of-1-bits",
+      "title": "Number of 1 Bits",
+      "difficulty": "Easy",
+      "topics": [
+        "Bit Manipulation",
+        "Divide and Conquer"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0191-number-of-1-bits",
+      "statementHtml": "<p>Given a positive integer <code>n</code>, write a function that returns the number of <span data-keyword=\"set-bit\">set bits</span> in its binary representation (also known as the <a href=\"http://en.wikipedia.org/wiki/Hamming_weight\" target=\"_blank\">Hamming weight</a>).</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 11</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The input binary string <strong>1011</strong> has a total of three set bits.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 128</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The input binary string <strong>10000000</strong> has a total of one set bit.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 2147483645</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">30</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The input binary string <strong>1111111111111111111111111111101</strong> has a total of thirty set bits.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> If this function is called many times, how would you optimize it?",
+      "solutions": [
+        {
+          "filename": "0191-number-of-1-bits.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def hammingWeight(self, n):\n        return bin(n).count('1')",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0191-number-of-1-bits/0191-number-of-1-bits.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 202,
+      "paddedId": "0202",
+      "slug": "0202-happy-number",
+      "title": "Happy Number",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Hash Table",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0202-happy-number",
+      "statementHtml": "<p>Write an algorithm to determine if a number <code>n</code> is happy.</p>\n\n<p>A <strong>happy number</strong> is a number defined by the following process:</p>\n\n<ul>\n\t<li>Starting with any positive integer, replace the number by the sum of the squares of its digits.</li>\n\t<li>Repeat the process until the number equals 1 (where it will stay), or it <strong>loops endlessly in a cycle</strong> which does not include 1.</li>\n\t<li>Those numbers for which this process <strong>ends in 1</strong> are happy.</li>\n</ul>\n\n<p>Return <code>true</code> <em>if</em> <code>n</code> <em>is a happy number, and</em> <code>false</code> <em>if not</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 19\n<strong>Output:</strong> true\n<strong>Explanation:</strong>\n1<sup>2</sup> + 9<sup>2</sup> = 82\n8<sup>2</sup> + 2<sup>2</sup> = 68\n6<sup>2</sup> + 8<sup>2</sup> = 100\n1<sup>2</sup> + 0<sup>2</sup> + 0<sup>2</sup> = 1\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 2\n<strong>Output:</strong> false\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0202-happy-number.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isHappy(self, n):\n                def sum_of_squares(num):\n                    total = 0\n                    while num > 0:\n                        digit = num % 10\n                        total += digit ** 2\n                        num = num // 10\n                    return total\n        \n                while n != 1 and n != 4:  \n                    n = sum_of_squares(n)\n        \n                return n == 1",
+          "lines": 14,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0202-happy-number/0202-happy-number.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 231,
+      "paddedId": "0231",
+      "slug": "0231-power-of-two",
+      "title": "Power of Two",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Recursion",
+        "Bit Manipulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0231-power-of-two",
+      "statementHtml": "<p>Given an integer <code>n</code>, return <em><code>true</code> if it is a power of two. Otherwise, return <code>false</code></em>.</p>\n\n<p>An integer <code>n</code> is a power of two, if there exists an integer <code>x</code> such that <code>n == 2<sup>x</sup></code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 1\n<strong>Output:</strong> true\n<strong>Explanation: </strong>2<sup>0</sup> = 1\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 16\n<strong>Output:</strong> true\n<strong>Explanation: </strong>2<sup>4</sup> = 16\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 3\n<strong>Output:</strong> false\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>-2<sup>31</sup> &lt;= n &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> Could you solve it without loops/recursion?",
+      "solutions": [
+        {
+          "filename": "0231-power-of-two.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isPowerOfTwo(self, n):\n        if n==0:\n            return False\n        return n&(n-1)==0",
+          "lines": 5,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0231-power-of-two/0231-power-of-two.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 258,
+      "paddedId": "0258",
+      "slug": "0258-add-digits",
+      "title": "Add Digits",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Simulation",
+        "Number Theory"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0258-add-digits",
+      "statementHtml": "<p>Given an integer <code>num</code>, repeatedly add all its digits until the result has only one digit, and return it.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 38\n<strong>Output:</strong> 2\n<strong>Explanation:</strong> The process is\n38 --&gt; 3 + 8 --&gt; 11\n11 --&gt; 1 + 1 --&gt; 2 \nSince 2 has only one digit, return it.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 0\n<strong>Output:</strong> 0\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= num &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> Could you do it without any loop/recursion in <code>O(1)</code> runtime?</p>",
+      "solutions": [
+        {
+          "filename": "0258-add-digits.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def addDigits(self, num):\n        if num == 0:\n            return 0\n        \n        return 1 + (num - 1) % 9",
+          "lines": 6,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0258-add-digits/0258-add-digits.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 268,
+      "paddedId": "0268",
+      "slug": "0268-missing-number",
+      "title": "Missing Number",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Hash Table",
+        "Array",
+        "Bit Manipulation",
+        "Binary Search",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0268-missing-number",
+      "statementHtml": "<p>Given an array <code>nums</code> containing <code>n</code> distinct numbers in the range <code>[0, n]</code>, return <em>the only number in the range that is missing from the array.</em></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [3,0,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><code>n = 3</code> since there are 3 numbers, so all numbers are in the range <code>[0,3]</code>. 2 is the missing number in the range since it does not appear in <code>nums</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [0,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><code>n = 2</code> since there are 2 numbers, so all numbers are in the range <code>[0,2]</code>. 2 is the missing number in the range since it does not appear in <code>nums</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [9,6,4,2,3,5,7,0,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">8</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><code>n = 9</code> since there are 9 numbers, so all numbers are in the range <code>[0,9]</code>. 8 is the missing number in the range since it does not appear in <code>nums</code>.</p>\n</div>\n\n<div class=\"simple-translate-system-theme\" id=\"simple-translate\">\n<div>\n<div class=\"simple-translate-button isShow\" style=\"background-image: url(&quot;moz-extension://8a9ffb6b-7e69-4e93-aae1-436a1448eff6/icons/512.png&quot;); height: 22px; width: 22px; top: 318px; left: 36px;\">&nbsp;</div>\n\n<div class=\"simple-translate-panel \" style=\"width: 300px; height: 200px; top: 0px; left: 0px; font-size: 13px;\">\n<div class=\"simple-translate-result-wrapper\" style=\"overflow: hidden;\">\n<div class=\"simple-translate-move\" draggable=\"true\">&nbsp;</div>\n\n<div class=\"simple-translate-result-contents\">\n<p class=\"simple-translate-result\" dir=\"auto\">&nbsp;</p>\n\n<p class=\"simple-translate-candidate\" dir=\"auto\">&nbsp;</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == nums.length</code></li>\n\t<li><code>1 &lt;= n &lt;= 10<sup>4</sup></code></li>\n\t<li><code>0 &lt;= nums[i] &lt;= n</code></li>\n\t<li>All the numbers of <code>nums</code> are <strong>unique</strong>.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> Could you implement a solution using only <code>O(1)</code> extra space complexity and <code>O(n)</code> runtime complexity?</p>",
+      "solutions": [
+        {
+          "filename": "0268-missing-number.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def missingNumber(self, nums):\n        n=len(nums)\n        e=n*(n+1)//2\n        a=sum(nums)\n        return e-a",
+          "lines": 6,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0268-missing-number/0268-missing-number.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 344,
+      "paddedId": "0344",
+      "slug": "0344-reverse-string",
+      "title": "Reverse String",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0344-reverse-string",
+      "statementHtml": "<p>Write a function that reverses a string. The input string is given as an array of characters <code>s</code>.</p>\n\n<p>You must do this by modifying the input array <a href=\"https://en.wikipedia.org/wiki/In-place_algorithm\" target=\"_blank\">in-place</a> with <code>O(1)</code> extra memory.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> s = [\"h\",\"e\",\"l\",\"l\",\"o\"]\n<strong>Output:</strong> [\"o\",\"l\",\"l\",\"e\",\"h\"]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> s = [\"H\",\"a\",\"n\",\"n\",\"a\",\"h\"]\n<strong>Output:</strong> [\"h\",\"a\",\"n\",\"n\",\"a\",\"H\"]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>s[i]</code> is a <a href=\"https://en.wikipedia.org/wiki/ASCII#Printable_characters\" target=\"_blank\">printable ascii character</a>.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0344-reverse-string.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def reverseString(self, s):\n        s.reverse()",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0344-reverse-string/0344-reverse-string.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 412,
+      "paddedId": "0412",
+      "slug": "0412-fizz-buzz",
+      "title": "Fizz Buzz",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0412-fizz-buzz",
+      "statementHtml": "<p>Given an integer <code>n</code>, return <em>a string array </em><code>answer</code><em> (<strong>1-indexed</strong>) where</em>:</p>\n\n<ul>\n\t<li><code>answer[i] == &quot;FizzBuzz&quot;</code> if <code>i</code> is divisible by <code>3</code> and <code>5</code>.</li>\n\t<li><code>answer[i] == &quot;Fizz&quot;</code> if <code>i</code> is divisible by <code>3</code>.</li>\n\t<li><code>answer[i] == &quot;Buzz&quot;</code> if <code>i</code> is divisible by <code>5</code>.</li>\n\t<li><code>answer[i] == i</code> (as a string) if none of the above conditions are true.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> n = 3\n<strong>Output:</strong> [\"1\",\"2\",\"Fizz\"]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> n = 5\n<strong>Output:</strong> [\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\"]\n</pre><p><strong class=\"example\">Example 3:</strong></p>\n<pre><strong>Input:</strong> n = 15\n<strong>Output:</strong> [\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\",\"Fizz\",\"7\",\"8\",\"Fizz\",\"Buzz\",\"11\",\"Fizz\",\"13\",\"14\",\"FizzBuzz\"]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10<sup>4</sup></code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0412-fizz-buzz.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def fizzBuzz(self, n):\n        ans = []\n        for i in range(1, n + 1):\n            ans.append(\n                \"FizzBuzz\" if i % 15 == 0 else\n                \"Buzz\" if i % 5 == 0 else\n                \"Fizz\" if i % 3 == 0 else\n                str(i)\n            )\n        return ans",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0412-fizz-buzz/0412-fizz-buzz.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 724,
+      "paddedId": "0724",
+      "slug": "0724-find-pivot-index",
+      "title": "Find Pivot Index",
+      "difficulty": "Easy",
+      "topics": [],
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0724-find-pivot-index",
+      "statementHtml": "<p>Given an array of integers <code>nums</code>, calculate the <strong>pivot index</strong> of this array.</p>\n\n<p>The <strong>pivot index</strong> is the index where the sum of all the numbers <strong>strictly</strong> to the left of the index is equal to the sum of all the numbers <strong>strictly</strong> to the index&#39;s right.</p>\n\n<p>If the index is on the left edge of the array, then the left sum is <code>0</code> because there are no elements to the left. This also applies to the right edge of the array.</p>\n\n<p>Return <em>the <strong>leftmost pivot index</strong></em>. If no such index exists, return <code>-1</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,7,3,6,5,6]\n<strong>Output:</strong> 3\n<strong>Explanation:</strong>\nThe pivot index is 3.\nLeft sum = nums[0] + nums[1] + nums[2] = 1 + 7 + 3 = 11\nRight sum = nums[4] + nums[5] = 5 + 6 = 11\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,3]\n<strong>Output:</strong> -1\n<strong>Explanation:</strong>\nThere is no index that satisfies the conditions in the problem statement.</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,1,-1]\n<strong>Output:</strong> 0\n<strong>Explanation:</strong>\nThe pivot index is 0.\nLeft sum = 0 (no elements to the left of index 0)\nRight sum = nums[1] + nums[2] = 1 + -1 = 0\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>-1000 &lt;= nums[i] &lt;= 1000</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Note:</strong> This question is the same as&nbsp;1991:&nbsp;<a href=\"https://leetcode.com/problems/find-the-middle-index-in-array/\" target=\"_blank\">https://leetcode.com/problems/find-the-middle-index-in-array/</a></p>",
+      "solutions": [
+        {
+          "filename": "0724-find-pivot-index.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def pivotIndex(self, nums):\n        for i in range(len(nums)):\n            if sum(nums[:i]) == sum(nums[i+1:]):\n                return i\n        \n        return -1",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0724-find-pivot-index/0724-find-pivot-index.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1281,
+      "paddedId": "1281",
+      "slug": "1281-subtract-the-product-and-sum-of-digits-of-an-integer",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "difficulty": "Easy",
+      "topics": [
+        "Math"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer",
+      "statementHtml": "Given an integer number <code>n</code>, return the difference between the product of its digits and the sum of its digits.\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 234\n<strong>Output:</strong> 15 \n<b>Explanation:</b> \nProduct of digits = 2 * 3 * 4 = 24 \nSum of digits = 2 + 3 + 4 = 9 \nResult = 24 - 9 = 15\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 4421\n<strong>Output:</strong> 21\n<b>Explanation: \n</b>Product of digits = 4 * 4 * 2 * 1 = 32 \nSum of digits = 4 + 4 + 2 + 1 = 11 \nResult = 32 - 11 = 21\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10^5</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def subtractProductAndSum(self, n):\n            return eval('*'.join(str(n))) - eval('+'.join(str(n)))",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1295,
+      "paddedId": "1295",
+      "slug": "1295-find-numbers-with-even-number-of-digits",
+      "title": "Find Numbers with Even Number of Digits",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Array"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1295-find-numbers-with-even-number-of-digits",
+      "statementHtml": "<p>Given an array <code>nums</code> of integers, return how many of them contain an <strong>even number</strong> of digits.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [12,345,2,6,7896]\n<strong>Output:</strong> 2\n<strong>Explanation: \n</strong>12 contains 2 digits (even number of digits).&nbsp;\n345 contains 3 digits (odd number of digits).&nbsp;\n2 contains 1 digit (odd number of digits).&nbsp;\n6 contains 1 digit (odd number of digits).&nbsp;\n7896 contains 4 digits (even number of digits).&nbsp;\nTherefore only 12 and 7896 contain an even number of digits.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [555,901,482,1771]\n<strong>Output:</strong> 1 \n<strong>Explanation: </strong>\nOnly 1771 contains an even number of digits.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 500</code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1295-find-numbers-with-even-number-of-digits.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def findNumbers(self, nums):\n        count = 0\n        for num in nums:\n            digits = 0\n            while num > 0:\n                num //= 10\n                digits += 1\n            if digits % 2 == 0:\n                count += 1\n        return count",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1342,
+      "paddedId": "1342",
+      "slug": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero",
+      "statementHtml": "<p>Given an integer <code>num</code>, return <em>the number of steps to reduce it to zero</em>.</p>\n\n<p>In one step, if the current number is even, you have to divide it by <code>2</code>, otherwise, you have to subtract <code>1</code> from it.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 14\n<strong>Output:</strong> 6\n<strong>Explanation:</strong>&nbsp;\nStep 1) 14 is even; divide by 2 and obtain 7.&nbsp;\nStep 2) 7 is odd; subtract 1 and obtain 6.\nStep 3) 6 is even; divide by 2 and obtain 3.&nbsp;\nStep 4) 3 is odd; subtract 1 and obtain 2.&nbsp;\nStep 5) 2 is even; divide by 2 and obtain 1.&nbsp;\nStep 6) 1 is odd; subtract 1 and obtain 0.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 8\n<strong>Output:</strong> 4\n<strong>Explanation:</strong>&nbsp;\nStep 1) 8 is even; divide by 2 and obtain 4.&nbsp;\nStep 2) 4 is even; divide by 2 and obtain 2.&nbsp;\nStep 3) 2 is even; divide by 2 and obtain 1.&nbsp;\nStep 4) 1 is odd; subtract 1 and obtain 0.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 123\n<strong>Output:</strong> 12\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= num &lt;= 10<sup>6</sup></code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def numberOfSteps(self,n):\n       steps = 0          \n    \n       while n != 0:      \n          if n % 2 == 0:\n              n=n//2\n          else:           \n              n = n - 1  \n          steps += 1      \n    \n       return steps",
+          "lines": 12,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1431,
+      "paddedId": "1431",
+      "slug": "1431-kids-with-the-greatest-number-of-candies",
+      "title": "Kids With the Greatest Number of Candies",
+      "difficulty": "Easy",
+      "topics": [
+        "Array"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1431-kids-with-the-greatest-number-of-candies",
+      "statementHtml": "<p>There are <code>n</code> kids with candies. You are given an integer array <code>candies</code>, where each <code>candies[i]</code> represents the number of candies the <code>i<sup>th</sup></code> kid has, and an integer <code>extraCandies</code>, denoting the number of extra candies that you have.</p>\n\n<p>Return <em>a boolean array </em><code>result</code><em> of length </em><code>n</code><em>, where </em><code>result[i]</code><em> is </em><code>true</code><em> if, after giving the </em><code>i<sup>th</sup></code><em> kid all the </em><code>extraCandies</code><em>, they will have the <strong>greatest</strong> number of candies among all the kids</em><em>, or </em><code>false</code><em> otherwise</em>.</p>\n\n<p>Note that <strong>multiple</strong> kids can have the <strong>greatest</strong> number of candies.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> candies = [2,3,5,1,3], extraCandies = 3\n<strong>Output:</strong> [true,true,true,false,true] \n<strong>Explanation:</strong> If you give all extraCandies to:\n- Kid 1, they will have 2 + 3 = 5 candies, which is the greatest among the kids.\n- Kid 2, they will have 3 + 3 = 6 candies, which is the greatest among the kids.\n- Kid 3, they will have 5 + 3 = 8 candies, which is the greatest among the kids.\n- Kid 4, they will have 1 + 3 = 4 candies, which is not the greatest among the kids.\n- Kid 5, they will have 3 + 3 = 6 candies, which is the greatest among the kids.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> candies = [4,2,1,1,2], extraCandies = 1\n<strong>Output:</strong> [true,false,false,false,false] \n<strong>Explanation:</strong> There is only 1 extra candy.\nKid 1 will always have the greatest number of candies, even if a different kid is given the extra candy.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> candies = [12,1,12], extraCandies = 10\n<strong>Output:</strong> [true,false,true]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == candies.length</code></li>\n\t<li><code>2 &lt;= n &lt;= 100</code></li>\n\t<li><code>1 &lt;= candies[i] &lt;= 100</code></li>\n\t<li><code>1 &lt;= extraCandies &lt;= 50</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1431-kids-with-the-greatest-number-of-candies.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def kidsWithCandies(self, candies, extraCandies):\n        m=max(candies)\n\n        a=[]\n        for c in candies:\n            a.append(c+extraCandies>=m)\n        return a",
+          "lines": 8,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1470,
+      "paddedId": "1470",
+      "slug": "1470-shuffle-the-array",
+      "title": "Shuffle the Array",
+      "difficulty": "Easy",
+      "topics": [
+        "Array"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-the-array",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1470-shuffle-the-array",
+      "statementHtml": "<p>Given the array <code>nums</code> consisting of <code>2n</code> elements in the form <code>[x<sub>1</sub>,x<sub>2</sub>,...,x<sub>n</sub>,y<sub>1</sub>,y<sub>2</sub>,...,y<sub>n</sub>]</code>.</p>\n\n<p><em>Return the array in the form</em> <code>[x<sub>1</sub>,y<sub>1</sub>,x<sub>2</sub>,y<sub>2</sub>,...,x<sub>n</sub>,y<sub>n</sub>]</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,5,1,3,4,7], n = 3\n<strong>Output:</strong> [2,3,5,4,1,7] \n<strong>Explanation:</strong> Since x<sub>1</sub>=2, x<sub>2</sub>=5, x<sub>3</sub>=1, y<sub>1</sub>=3, y<sub>2</sub>=4, y<sub>3</sub>=7 then the answer is [2,3,5,4,1,7].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,3,4,4,3,2,1], n = 4\n<strong>Output:</strong> [1,4,2,3,3,2,4,1]\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,1,2,2], n = 2\n<strong>Output:</strong> [1,2,1,2]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 500</code></li>\n\t<li><code>nums.length == 2n</code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 10^3</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1470-shuffle-the-array.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def shuffle(self, nums, n):\n        a=[]\n        for i in range(n):\n            a.append(nums[i])\n            a.append(nums[i+n])\n        return a",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1470-shuffle-the-array/1470-shuffle-the-array.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1480,
+      "paddedId": "1480",
+      "slug": "1480-running-sum-of-1d-array",
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1480-running-sum-of-1d-array",
+      "statementHtml": "<p>Given an array <code>nums</code>. We define a running sum of an array as&nbsp;<code>runningSum[i] = sum(nums[0]&hellip;nums[i])</code>.</p>\n\n<p>Return the running sum of <code>nums</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,3,4]\n<strong>Output:</strong> [1,3,6,10]\n<strong>Explanation:</strong> Running sum is obtained as follows: [1, 1+2, 1+2+3, 1+2+3+4].</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,1,1,1,1]\n<strong>Output:</strong> [1,2,3,4,5]\n<strong>Explanation:</strong> Running sum is obtained as follows: [1, 1+1, 1+1+1, 1+1+1+1, 1+1+1+1+1].</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [3,1,2,10,1]\n<strong>Output:</strong> [3,4,6,16,17]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 1000</code></li>\n\t<li><code>-10^6&nbsp;&lt;= nums[i] &lt;=&nbsp;10^6</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1480-running-sum-of-1d-array.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def runningSum(self, nums):\n        n=len(nums)\n        a=[0]*n\n\n        for i in range(n):\n            t=0\n            for j in range(i+1):\n                t+=nums[j]\n            a[i] = t\n        return a",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1518,
+      "paddedId": "1518",
+      "slug": "1518-water-bottles",
+      "title": "Water Bottles",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Simulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/water-bottles",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1518-water-bottles",
+      "statementHtml": "<p>There are <code>numBottles</code> water bottles that are initially full of water. You can exchange <code>numExchange</code> empty water bottles from the market with one full water bottle.</p>\n\n<p>The operation of drinking a full water bottle turns it into an empty bottle.</p>\n\n<p>Given the two integers <code>numBottles</code> and <code>numExchange</code>, return <em>the <strong>maximum</strong> number of water bottles you can drink</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/07/01/sample_1_1875.png\" style=\"width: 500px; height: 245px;\" />\n<pre>\n<strong>Input:</strong> numBottles = 9, numExchange = 3\n<strong>Output:</strong> 13\n<strong>Explanation:</strong> You can exchange 3 empty bottles to get 1 full water bottle.\nNumber of water bottles you can drink: 9 + 3 + 1 = 13.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/07/01/sample_2_1875.png\" style=\"width: 500px; height: 183px;\" />\n<pre>\n<strong>Input:</strong> numBottles = 15, numExchange = 4\n<strong>Output:</strong> 19\n<strong>Explanation:</strong> You can exchange 4 empty bottles to get 1 full water bottle. \nNumber of water bottles you can drink: 15 + 3 + 1 = 19.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= numBottles &lt;= 100</code></li>\n\t<li><code>2 &lt;= numExchange &lt;= 100</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1518-water-bottles.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def numWaterBottles(self, numBottles, numExchange):\n        t=numBottles\n        e=numBottles\n        while e>=numExchange:\n            n=e//numExchange\n            l=e%numExchange\n\n            t+=n\n            e=n+l\n        return t",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1518-water-bottles/1518-water-bottles.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1672,
+      "paddedId": "1672",
+      "slug": "1672-richest-customer-wealth",
+      "title": "Richest Customer Wealth",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/richest-customer-wealth",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1672-richest-customer-wealth",
+      "statementHtml": "<p>You are given an <code>m x n</code> integer grid <code>accounts</code> where <code>accounts[i][j]</code> is the amount of money the <code>i​​​​​<sup>​​​​​​th</sup>​​​​</code> customer has in the <code>j​​​​​<sup>​​​​​​th</sup></code>​​​​ bank. Return<em> the <strong>wealth</strong> that the richest customer has.</em></p>\n\n<p>A customer&#39;s <strong>wealth</strong> is the amount of money they have in all their bank accounts. The richest customer is the customer that has the maximum <strong>wealth</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> accounts = [[1,2,3],[3,2,1]]\n<strong>Output:</strong> 6\n<strong>Explanation</strong><strong>:</strong>\n<code>1st customer has wealth = 1 + 2 + 3 = 6\n</code><code>2nd customer has wealth = 3 + 2 + 1 = 6\n</code>Both customers are considered the richest with a wealth of 6 each, so return 6.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> accounts = [[1,5],[7,3],[3,5]]\n<strong>Output:</strong> 10\n<strong>Explanation</strong>: \n1st customer has wealth = 6\n2nd customer has wealth = 10 \n3rd customer has wealth = 8\nThe 2nd customer is the richest with a wealth of 10.</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> accounts = [[2,8,7],[7,1,3],[1,9,5]]\n<strong>Output:</strong> 17\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>m ==&nbsp;accounts.length</code></li>\n\t<li><code>n ==&nbsp;accounts[i].length</code></li>\n\t<li><code>1 &lt;= m, n &lt;= 50</code></li>\n\t<li><code>1 &lt;= accounts[i][j] &lt;= 100</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1672-richest-customer-wealth.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def maximumWealth(self, accounts):\n       return max(map(sum, accounts))",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1672-richest-customer-wealth/1672-richest-customer-wealth.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1716,
+      "paddedId": "1716",
+      "slug": "1716-calculate-money-in-leetcode-bank",
+      "title": "Calculate Money in Leetcode Bank",
+      "difficulty": "Easy",
+      "topics": [
+        "Math"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-money-in-leetcode-bank",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1716-calculate-money-in-leetcode-bank",
+      "statementHtml": "<p>Hercy wants to save money for his first car. He puts money in the Leetcode&nbsp;bank <strong>every day</strong>.</p>\n\n<p>He starts by putting in <code>$1</code> on Monday, the first day. Every day from Tuesday to Sunday, he will put in <code>$1</code> more than the day before. On every subsequent Monday, he will put in <code>$1</code> more than the <strong>previous Monday</strong>.<span style=\"display: none;\"> </span></p>\n\n<p>Given <code>n</code>, return <em>the total amount of money he will have in the Leetcode bank at the end of the </em><code>n<sup>th</sup></code><em> day.</em></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 4\n<strong>Output:</strong> 10\n<strong>Explanation:</strong>&nbsp;After the 4<sup>th</sup> day, the total is 1 + 2 + 3 + 4 = 10.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 10\n<strong>Output:</strong> 37\n<strong>Explanation:</strong>&nbsp;After the 10<sup>th</sup> day, the total is (1 + 2 + 3 + 4 + 5 + 6 + 7) + (2 + 3 + 4) = 37. Notice that on the 2<sup>nd</sup> Monday, Hercy only puts in $2.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 20\n<strong>Output:</strong> 96\n<strong>Explanation:</strong>&nbsp;After the 20<sup>th</sup> day, the total is (1 + 2 + 3 + 4 + 5 + 6 + 7) + (2 + 3 + 4 + 5 + 6 + 7 + 8) + (3 + 4 + 5 + 6 + 7 + 8) = 96.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 1000</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1716-calculate-money-in-leetcode-bank.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def totalMoney(self, n):\n        total = 0\n        week = 1          \n        day_in_week = 0   \n        \n        for i in range(n):              \n            today = week + day_in_week  \n            total += today              \n            \n            day_in_week += 1            \n            if day_in_week == 7:        \n                day_in_week = 0         \n                week += 1              \n        \n        return total",
+          "lines": 16,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1716-calculate-money-in-leetcode-bank/1716-calculate-money-in-leetcode-bank.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1732,
+      "paddedId": "1732",
+      "slug": "1732-find-the-highest-altitude",
+      "title": "Find the Highest Altitude",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-highest-altitude",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1732-find-the-highest-altitude",
+      "statementHtml": "<p>There is a biker going on a road trip. The road trip consists of <code>n + 1</code> points at various altitudes. The biker starts his trip on point <code>0</code> with altitude equal <code>0</code>.</p>\n\n<p>You are given an integer array <code>gain</code> of length <code>n</code> where <code>gain[i]</code> is the <strong>net gain in altitude</strong> between points <code>i</code>​​​​​​ and <code>i + 1</code> for all (<code>0 &lt;= i &lt; n)</code>. Return <em>the <strong>highest altitude</strong> of a point.</em></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> gain = [-5,1,5,0,-7]\n<strong>Output:</strong> 1\n<strong>Explanation:</strong> The altitudes are [0,-5,-4,1,1,-6]. The highest is 1.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> gain = [-4,-3,-2,-1,4,3,2]\n<strong>Output:</strong> 0\n<strong>Explanation:</strong> The altitudes are [0,-4,-7,-9,-10,-6,-3,-1]. The highest is 0.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == gain.length</code></li>\n\t<li><code>1 &lt;= n &lt;= 100</code></li>\n\t<li><code>-100 &lt;= gain[i] &lt;= 100</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1732-find-the-highest-altitude.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def largestAltitude(self, gain):\n        a = [0]                   \n        \n        for g in gain:\n            a.append(a[-1] + g)  \n        \n        return max(a)",
+          "lines": 8,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1732-find-the-highest-altitude/1732-find-the-highest-altitude.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1920,
+      "paddedId": "1920",
+      "slug": "1920-build-array-from-permutation",
+      "title": "Build Array from Permutation",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1920-build-array-from-permutation",
+      "statementHtml": "<p>Given a <strong>zero-based permutation</strong> <code>nums</code> (<strong>0-indexed</strong>), build an array <code>ans</code> of the <strong>same length</strong> where <code>ans[i] = nums[nums[i]]</code> for each <code>0 &lt;= i &lt; nums.length</code> and return it.</p>\n\n<p>A <strong>zero-based permutation</strong> <code>nums</code> is an array of <strong>distinct</strong> integers from <code>0</code> to <code>nums.length - 1</code> (<strong>inclusive</strong>).</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [0,2,1,5,3,4]\n<strong>Output:</strong> [0,1,2,4,5,3]<strong>\nExplanation:</strong> The array ans is built as follows: \nans = [nums[nums[0]], nums[nums[1]], nums[nums[2]], nums[nums[3]], nums[nums[4]], nums[nums[5]]]\n    = [nums[0], nums[2], nums[1], nums[5], nums[3], nums[4]]\n    = [0,1,2,4,5,3]</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [5,0,1,2,3,4]\n<strong>Output:</strong> [4,5,0,1,2,3]\n<strong>Explanation:</strong> The array ans is built as follows:\nans = [nums[nums[0]], nums[nums[1]], nums[nums[2]], nums[nums[3]], nums[nums[4]], nums[nums[5]]]\n    = [nums[5], nums[0], nums[1], nums[2], nums[3], nums[4]]\n    = [4,5,0,1,2,3]</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 1000</code></li>\n\t<li><code>0 &lt;= nums[i] &lt; nums.length</code></li>\n\t<li>The elements in <code>nums</code> are <strong>distinct</strong>.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow-up:</strong> Can you solve it without using an extra space (i.e., <code>O(1)</code> memory)?</p>",
+      "solutions": [
+        {
+          "filename": "1920-build-array-from-permutation.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def buildArray(self, nums):\n        n=len(nums)\n        a=[0]*n\n\n        for i in range(n):\n            a[i]=nums[nums[i]]\n        return a",
+          "lines": 8,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1920-build-array-from-permutation/1920-build-array-from-permutation.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1929,
+      "paddedId": "1929",
+      "slug": "1929-concatenation-of-array",
+      "title": "Concatenation of Array",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1929-concatenation-of-array",
+      "statementHtml": "<p>Given an integer array <code>nums</code> of length <code>n</code>, you want to create an array <code>ans</code> of length <code>2n</code> where <code>ans[i] == nums[i]</code> and <code>ans[i + n] == nums[i]</code> for <code>0 &lt;= i &lt; n</code> (<strong>0-indexed</strong>).</p>\n\n<p>Specifically, <code>ans</code> is the <strong>concatenation</strong> of two <code>nums</code> arrays.</p>\n\n<p>Return <em>the array </em><code>ans</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,1]\n<strong>Output:</strong> [1,2,1,1,2,1]\n<strong>Explanation:</strong> The array ans is formed as follows:\n- ans = [nums[0],nums[1],nums[2],nums[0],nums[1],nums[2]]\n- ans = [1,2,1,1,2,1]</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,2,1]\n<strong>Output:</strong> [1,3,2,1,1,3,2,1]\n<strong>Explanation:</strong> The array ans is formed as follows:\n- ans = [nums[0],nums[1],nums[2],nums[3],nums[0],nums[1],nums[2],nums[3]]\n- ans = [1,3,2,1,1,3,2,1]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == nums.length</code></li>\n\t<li><code>1 &lt;= n &lt;= 1000</code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 1000</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1929-concatenation-of-array.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def getConcatenation(self, nums):\n        return nums+nums",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1929-concatenation-of-array/1929-concatenation-of-array.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1991,
+      "paddedId": "1991",
+      "slug": "1991-find-the-middle-index-in-array",
+      "title": "Find the Middle Index in Array",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-middle-index-in-array",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1991-find-the-middle-index-in-array",
+      "statementHtml": "<p>Given a <strong>0-indexed</strong> integer array <code>nums</code>, find the <strong>leftmost</strong> <code>middleIndex</code> (i.e., the smallest amongst all the possible ones).</p>\n\n<p>A <code>middleIndex</code> is an index where <code>nums[0] + nums[1] + ... + nums[middleIndex-1] == nums[middleIndex+1] + nums[middleIndex+2] + ... + nums[nums.length-1]</code>.</p>\n\n<p>If <code>middleIndex == 0</code>, the left side sum is considered to be <code>0</code>. Similarly, if <code>middleIndex == nums.length - 1</code>, the right side sum is considered to be <code>0</code>.</p>\n\n<p>Return <em>the <strong>leftmost</strong> </em><code>middleIndex</code><em> that satisfies the condition, or </em><code>-1</code><em> if there is no such index</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,3,-1,<u>8</u>,4]\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> The sum of the numbers before index 3 is: 2 + 3 + -1 = 4\nThe sum of the numbers after index 3 is: 4 = 4\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,-1,<u>4</u>]\n<strong>Output:</strong> 2\n<strong>Explanation:</strong> The sum of the numbers before index 2 is: 1 + -1 = 0\nThe sum of the numbers after index 2 is: 0\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,5]\n<strong>Output:</strong> -1\n<strong>Explanation:</strong> There is no valid middleIndex.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 100</code></li>\n\t<li><code>-1000 &lt;= nums[i] &lt;= 1000</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Note:</strong> This question is the same as&nbsp;724:&nbsp;<a href=\"https://leetcode.com/problems/find-pivot-index/\" target=\"_blank\">https://leetcode.com/problems/find-pivot-index/</a></p>",
+      "solutions": [
+        {
+          "filename": "1991-find-the-middle-index-in-array.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def findMiddleIndex(self, nums):\n        for i in range(len(nums)):\n            if sum(nums[:i]) == sum(nums[i+1:]):\n                return i\n        \n        return -1",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 2011,
+      "paddedId": "2011",
+      "slug": "2011-final-value-of-variable-after-performing-operations",
+      "title": "Final Value of Variable After Performing Operations",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Array",
+        "Simulation"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/final-value-of-variable-after-performing-operations",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/2011-final-value-of-variable-after-performing-operations",
+      "statementHtml": "<p>There is a programming language with only <strong>four</strong> operations and <strong>one</strong> variable <code>X</code>:</p>\n\n<ul>\n\t<li><code>++X</code> and <code>X++</code> <strong>increments</strong> the value of the variable <code>X</code> by <code>1</code>.</li>\n\t<li><code>--X</code> and <code>X--</code> <strong>decrements</strong> the value of the variable <code>X</code> by <code>1</code>.</li>\n</ul>\n\n<p>Initially, the value of <code>X</code> is <code>0</code>.</p>\n\n<p>Given an array of strings <code>operations</code> containing a list of operations, return <em>the <strong>final </strong>value of </em><code>X</code> <em>after performing all the operations</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> operations = [&quot;--X&quot;,&quot;X++&quot;,&quot;X++&quot;]\n<strong>Output:</strong> 1\n<strong>Explanation:</strong>&nbsp;The operations are performed as follows:\nInitially, X = 0.\n--X: X is decremented by 1, X =  0 - 1 = -1.\nX++: X is incremented by 1, X = -1 + 1 =  0.\nX++: X is incremented by 1, X =  0 + 1 =  1.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> operations = [&quot;++X&quot;,&quot;++X&quot;,&quot;X++&quot;]\n<strong>Output:</strong> 3\n<strong>Explanation: </strong>The operations are performed as follows:\nInitially, X = 0.\n++X: X is incremented by 1, X = 0 + 1 = 1.\n++X: X is incremented by 1, X = 1 + 1 = 2.\nX++: X is incremented by 1, X = 2 + 1 = 3.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> operations = [&quot;X++&quot;,&quot;++X&quot;,&quot;--X&quot;,&quot;X--&quot;]\n<strong>Output:</strong> 0\n<strong>Explanation:</strong>&nbsp;The operations are performed as follows:\nInitially, X = 0.\nX++: X is incremented by 1, X = 0 + 1 = 1.\n++X: X is incremented by 1, X = 1 + 1 = 2.\n--X: X is decremented by 1, X = 2 - 1 = 1.\nX--: X is decremented by 1, X = 1 - 1 = 0.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= operations.length &lt;= 100</code></li>\n\t<li><code>operations[i]</code> will be either <code>&quot;++X&quot;</code>, <code>&quot;X++&quot;</code>, <code>&quot;--X&quot;</code>, or <code>&quot;X--&quot;</code>.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "2011-final-value-of-variable-after-performing-operations.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def finalValueAfterOperations(self, operations):\n        X = 0\n        \n        for op in operations:\n            if op == \"++X\" or op == \"X++\":\n                X += 1\n            elif op == \"--X\" or op == \"X--\":\n                X -= 1\n        \n        return X",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 2235,
+      "paddedId": "2235",
+      "slug": "2235-add-two-integers",
+      "title": "Add Two Integers",
+      "difficulty": "Easy",
+      "topics": [
+        "Math"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/2235-add-two-integers",
+      "statementHtml": "Given two integers <code>num1</code> and <code>num2</code>, return <em>the <strong>sum</strong> of the two integers</em>.\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> num1 = 12, num2 = 5\n<strong>Output:</strong> 17\n<strong>Explanation:</strong> num1 is 12, num2 is 5, and their sum is 12 + 5 = 17, so 17 is returned.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> num1 = -10, num2 = 4\n<strong>Output:</strong> -6\n<strong>Explanation:</strong> num1 + num2 = -6, so -6 is returned.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>-100 &lt;= num1, num2 &lt;= 100</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "2235-add-two-integers.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def sum(self, num1, num2):\n            b=num1+num2\n            return b",
+          "lines": 4,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/2235-add-two-integers/2235-add-two-integers.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 2520,
+      "paddedId": "2520",
+      "slug": "2520-count-the-digits-that-divide-a-number",
+      "title": "Count the Digits That Divide a Number",
+      "difficulty": "Easy",
+      "topics": [
+        "Math"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-digits-that-divide-a-number",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/2520-count-the-digits-that-divide-a-number",
+      "statementHtml": "<p>Given an integer <code>num</code>, return <em>the number of digits in <code>num</code> that divide </em><code>num</code>.</p>\n\n<p>An integer <code>val</code> divides <code>nums</code> if <code>nums % val == 0</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong>Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 7\n<strong>Output:</strong> 1\n<strong>Explanation:</strong> 7 divides itself, hence the answer is 1.\n</pre>\n\n<p><strong>Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 121\n<strong>Output:</strong> 2\n<strong>Explanation:</strong> 121 is divisible by 1, but not 2. Since 1 occurs twice as a digit, we return 2.\n</pre>\n\n<p><strong>Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> num = 1248\n<strong>Output:</strong> 4\n<strong>Explanation:</strong> 1248 is divisible by all of its digits, hence the answer is 4.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= num &lt;= 10<sup>9</sup></code></li>\n\t<li><code>num</code> does not contain <code>0</code> as one of its digits.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "2520-count-the-digits-that-divide-a-number.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def countDigits(self, num):\n        c =0\n        t=num\n        while t>0:\n            d=t%10\n            t=t//10\n            if d>0:\n                if num%d==0:\n                    c+=1\n        return c",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 2574,
+      "paddedId": "2574",
+      "slug": "2574-left-and-right-sum-differences",
+      "title": "Left and Right Sum Differences",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/2574-left-and-right-sum-differences",
+      "statementHtml": "<p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of size <code>n</code>.</p>\n\n<p>Define two arrays <code>leftSum</code> and <code>rightSum</code> where:</p>\n\n<ul>\n\t<li><code>leftSum[i]</code> is the sum of elements to the left of the index <code>i</code> in the array <code>nums</code>. If there is no such element, <code>leftSum[i] = 0</code>.</li>\n\t<li><code>rightSum[i]</code> is the sum of elements to the right of the index <code>i</code> in the array <code>nums</code>. If there is no such element, <code>rightSum[i] = 0</code>.</li>\n</ul>\n\n<p>Return an integer array <code>answer</code> of size <code>n</code> where <code>answer[i] = |leftSum[i] - rightSum[i]|</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [10,4,8,3]\n<strong>Output:</strong> [15,1,11,22]\n<strong>Explanation:</strong> The array leftSum is [0,10,14,22] and the array rightSum is [15,11,3,0].\nThe array answer is [|0 - 15|,|10 - 11|,|14 - 3|,|22 - 0|] = [15,1,11,22].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1]\n<strong>Output:</strong> [0]\n<strong>Explanation:</strong> The array leftSum is [0] and the array rightSum is [0].\nThe array answer is [|0 - 0|] = [0].\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 1000</code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "2574-left-and-right-sum-differences.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def leftRightDifference(self, nums):\n        total = sum(nums)\n        left = 0\n        ans = []\n        \n        for i in range(len(nums)):\n            right = total - left - nums[i]\n            ans.append(abs(left - right))\n            left += nums[i]\n        \n        return ans",
+          "lines": 12,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 3561,
+      "paddedId": "3561",
+      "slug": "3561-resulting-string-after-adjacent-removals",
+      "title": "Resulting String After Adjacent Removals",
+      "difficulty": "Medium",
+      "topics": [],
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/3561-resulting-string-after-adjacent-removals",
+      "statementHtml": "<p>You are given a string <code>s</code> consisting of lowercase English letters.</p>\n\n<p>You <strong>must</strong> repeatedly perform the following operation while the string <code>s</code> has <strong>at least</strong> two <strong>consecutive </strong>characters:</p>\n\n<ul>\n\t<li>Remove the <strong>leftmost</strong> pair of <strong>adjacent</strong> characters in the string that are <strong>consecutive</strong> in the alphabet, in either order (e.g., <code>&#39;a&#39;</code> and <code>&#39;b&#39;</code>, or <code>&#39;b&#39;</code> and <code>&#39;a&#39;</code>).</li>\n\t<li>Shift the remaining characters to the left to fill the gap.</li>\n</ul>\n\n<p>Return the resulting string after no more operations can be performed.</p>\n\n<p><strong>Note:</strong> Consider the alphabet as circular, thus <code>&#39;a&#39;</code> and <code>&#39;z&#39;</code> are consecutive.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;abc&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;c&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Remove <code>&quot;ab&quot;</code> from the string, leaving <code>&quot;c&quot;</code> as the remaining string.</li>\n\t<li>No further operations are possible. Thus, the resulting string after all possible removals is <code>&quot;c&quot;</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;adcb&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Remove <code>&quot;dc&quot;</code> from the string, leaving <code>&quot;ab&quot;</code> as the remaining string.</li>\n\t<li>Remove <code>&quot;ab&quot;</code> from the string, leaving <code>&quot;&quot;</code> as the remaining string.</li>\n\t<li>No further operations are possible. Thus, the resulting string after all possible removals is <code>&quot;&quot;</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;zadb&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;db&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Remove <code>&quot;za&quot;</code> from the string, leaving <code>&quot;db&quot;</code> as the remaining string.</li>\n\t<li>No further operations are possible. Thus, the resulting string after all possible removals is <code>&quot;db&quot;</code>.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>s</code> consists only of lowercase English letters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "3561-resulting-string-after-adjacent-removals.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def resultingString(self, s):\n        stack = []\n        for c in s:\n            if stack:\n                diff = abs(ord(stack[-1]) - ord(c))\n                if diff == 1 or diff == 25:\n                    stack.pop()\n                    continue\n            stack.append(c)\n        return \"\".join(stack)",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 3884,
+      "paddedId": "3884",
+      "slug": "3884-first-matching-character-from-both-ends",
+      "title": "First Matching Character From Both Ends",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/3884-first-matching-character-from-both-ends",
+      "statementHtml": "<p>You are given a string <code>s</code> of length <code>n</code> consisting of lowercase English letters.</p>\n\n<p>Return the smallest index <code>i</code> such that <code>s[i] == s[n - i - 1]</code>.</p>\n\n<p>If no such index exists, return -1.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;abcacbd&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>At index <code>i = 1</code>, <code>s[1]</code> and <code>s[5]</code> are both <code>&#39;b&#39;</code>.</p>\n\n<p>No smaller index satisfies the condition, so the answer is 1.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;abc&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>​​​​​​​At index <code>i = 1</code>, the two compared positions coincide, so both characters are <code>&#39;b&#39;</code>.</p>\n\n<p>No smaller index satisfies the condition, so the answer is 1.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;abcdab&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">-1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>​​​​​​​For every index <code>i</code>, the characters at positions <code>i</code> and <code>n - i - 1</code> are different.</p>\n\n<p>Therefore, no valid index exists, so the answer is -1.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n == s.length &lt;= 100</code></li>\n\t<li><code>s</code> consists of lowercase English letters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "3884-first-matching-character-from-both-ends.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def firstMatchingIndex(self, s):\n        for i in range(len(s)):\n            if s[i]==s[len(s)-1-i]:\n                return i\n        return -1",
+          "lines": 6,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    }
+  ]
+}
