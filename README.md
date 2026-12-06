@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
+| [0231-power-of-two](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0002-add-two-numbers) |
+| [0231-power-of-two](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0231-power-of-two) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Simulation
 |  |
