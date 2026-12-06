@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1672-richest-customer-wealth) |
+| [1732-find-the-highest-altitude](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1991-find-the-middle-index-in-array) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/2574-left-and-right-sum-differences) |
 ## Matrix
