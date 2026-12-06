@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0412-fizz-buzz) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Stack
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1518-water-bottles) |
 | [1920-build-array-from-permutation](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Number Theory
 |  |
 | ------- |
