@@ -57,6 +57,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
@@ -84,6 +85,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
