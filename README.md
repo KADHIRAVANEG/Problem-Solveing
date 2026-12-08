@@ -69,6 +69,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0485-max-consecutive-ones) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1470-shuffle-the-array) |
