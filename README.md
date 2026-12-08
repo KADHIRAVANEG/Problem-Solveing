@@ -46,6 +46,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## String
 |  |
@@ -70,6 +71,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0485-max-consecutive-ones) |
@@ -101,6 +103,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
@@ -136,6 +139,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
@@ -143,6 +147,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0414-third-maximum-number) |
 ## Prefix Sum
 |  |
