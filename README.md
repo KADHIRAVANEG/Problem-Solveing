@@ -65,6 +65,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0709-to-lower-case) |
@@ -127,6 +128,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0557-reverse-words-in-a-string-iii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
@@ -194,6 +196,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | ------- |
 | [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0392-is-subsequence) |
 ## Counting
 |  |
 | ------- |
