@@ -49,6 +49,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## String
@@ -59,6 +60,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0125-valid-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -190,6 +192,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
