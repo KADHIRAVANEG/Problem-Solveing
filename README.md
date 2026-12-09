@@ -57,6 +57,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0242-valid-anagram) |
@@ -75,6 +76,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
@@ -204,4 +206,8 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0387-first-unique-character-in-a-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
