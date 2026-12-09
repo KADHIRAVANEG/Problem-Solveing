@@ -65,6 +65,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0001-two-sum](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
+| [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -133,6 +134,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0191-number-of-1-bits) |
 ## Floyd's Cycle Finding Algorithm
@@ -169,6 +171,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Counting
 |  |
