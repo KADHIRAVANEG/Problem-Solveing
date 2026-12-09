@@ -54,6 +54,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | ------- |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0412-fizz-buzz) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -108,6 +109,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0344-reverse-string) |
