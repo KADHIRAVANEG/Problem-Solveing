@@ -72,6 +72,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0771-jewels-and-stones](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1678-goal-parser-interpretation) |
+| [1768-merge-strings-alternately](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1768-merge-strings-alternately) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
@@ -130,6 +131,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0350-intersection-of-two-arrays-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0557-reverse-words-in-a-string-iii) |
+| [1768-merge-strings-alternately](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1768-merge-strings-alternately) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
