@@ -3,38 +3,47 @@
     "repoOwner": "KADHIRAVANEG",
     "repoName": "Problem-Solveing",
     "repoUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing",
-    "total": 35,
+    "total": 66,
     "difficulties": {
-      "Easy": 32,
-      "Medium": 3,
+      "Easy": 60,
+      "Medium": 6,
       "Hard": 0
     },
     "languages": {
-      "Python": 34,
+      "Python": 65,
       "C": 1
     },
     "topics": {
-      "Array": 15,
-      "Math": 14,
+      "Array": 31,
+      "String": 23,
+      "Hash Table": 17,
+      "Math": 15,
+      "Two Pointers": 14,
+      "Sorting": 9,
       "Simulation": 6,
-      "String": 6,
       "Bit Manipulation": 5,
-      "Hash Table": 4,
-      "Prefix Sum": 4,
-      "Two Pointers": 3,
+      "Prefix Sum": 5,
+      "Binary Search": 3,
+      "Counting": 3,
+      "Divide and Conquer": 3,
+      "Dynamic Programming": 3,
       "Recursion": 2,
-      "Binary Search": 1,
+      "Boyer–Moore Majority Vote Algorithm": 1,
+      "Boyer–Moore String-Search Algorithm": 1,
       "Bracket Sequences": 1,
-      "Divide and Conquer": 1,
-      "Dynamic Programming": 1,
       "Floyd's Cycle Finding Algorithm": 1,
+      "Greedy": 1,
+      "Knuth–Morris–Pratt Algorithm": 1,
       "Linked List": 1,
       "Matrix": 1,
       "Number Theory": 1,
-      "Sorting": 1,
-      "Stack": 1
+      "Queue": 1,
+      "Stack": 1,
+      "String Matching": 1,
+      "Trie": 1,
+      "Z Algorithm": 1
     },
-    "generatedAt": "2026-12-06T13:04:30Z"
+    "generatedAt": "2026-12-10T10:27:29Z"
   },
   "problems": [
     {
@@ -169,6 +178,34 @@
       ]
     },
     {
+      "id": 14,
+      "paddedId": "0014",
+      "slug": "0014-longest-common-prefix",
+      "title": "Longest Common Prefix",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Array",
+        "Trie"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0014-longest-common-prefix",
+      "statementHtml": "<p>Write a function to find the longest common prefix string amongst an array of strings.</p>\n\n<p>If there is no common prefix, return an empty string <code>&quot;&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> strs = [&quot;flower&quot;,&quot;flow&quot;,&quot;flight&quot;]\n<strong>Output:</strong> &quot;fl&quot;\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> strs = [&quot;dog&quot;,&quot;racecar&quot;,&quot;car&quot;]\n<strong>Output:</strong> &quot;&quot;\n<strong>Explanation:</strong> There is no common prefix among the input strings.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= strs.length &lt;= 200</code></li>\n\t<li><code>0 &lt;= strs[i].length &lt;= 200</code></li>\n\t<li><code>strs[i]</code> consists of only lowercase English letters if it is non-empty.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0014-longest-common-prefix.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def longestCommonPrefix(self, strs):\n        if not strs:\n            return \"\"\n        for i in range(len(strs[0])):\n            ch = strs[0][i]\n            for s in strs[1:]:\n                if i == len(s) or s[i] != ch:\n                    return strs[0][:i]\n        return strs[0]",
+          "lines": 10,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0014-longest-common-prefix/0014-longest-common-prefix.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
       "id": 20,
       "paddedId": "0020",
       "slug": "0020-valid-parentheses",
@@ -187,9 +224,206 @@
           "filename": "0020-valid-parentheses.py",
           "language": "Python",
           "highlightLang": "python",
-          "code": "class Solution(object):\n    def isValid(self, s):\n        stack = []\n        hash = {')': '(', ']': '[', '}': '{'}\n        \n        for char in s:\n            if char in hash:\n                if stack and stack[-1] == hash[char]:\n                    stack.pop() \n                else:\n                    return False  \n            else:\n                stack.append(char)\n        \n        return not stack",
-          "lines": 15,
+          "code": "class Solution(object):\n    def isValid(self, s):\n        stack = []\n        m = {\"(\": \")\", \"[\": \"]\", \"{\": \"}\"}\n        for ch in s:\n            if ch in m:\n                stack.append(m[ch])\n            elif not stack or stack.pop()!=ch:\n                return False\n\n        return not stack",
+          "lines": 11,
           "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0020-valid-parentheses/0020-valid-parentheses.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 26,
+      "paddedId": "0026",
+      "slug": "0026-remove-duplicates-from-sorted-array",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0026-remove-duplicates-from-sorted-array",
+      "statementHtml": "<p>You are given an integer array <code>nums</code> sorted in <strong>non-decreasing order</strong>. Let <code>k</code> be the number of distinct elements in <code>nums</code>.</p>\n\n<p>Your task is to:</p>\n\n<ul>\n\t<li>Modify <code>nums</code> <a href=\"https://en.wikipedia.org/wiki/In-place_algorithm\" target=\"_blank\"><strong>in-place</strong></a> so that its first <code>k</code> elements contain each distinct value exactly once, in sorted order.</li>\n\t<li>Return <code>k</code>.</li>\n</ul>\n\n<p>Only the first <code>k</code> elements of <code>nums</code> are checked. The remaining elements can have any value, and you do not need to change the length of the array.</p>\n\n<p><strong>Custom Judge:</strong></p>\n\n<p>The judge will test your solution with the following code:</p>\n\n<pre>\nint[] nums = [...]; // Input array\nint[] expectedNums = [...]; // The expected answer with correct length\n\nint k = removeDuplicates(nums); // Calls your implementation\n\nassert k == expectedNums.length;\nfor (int i = 0; i &lt; k; i++) {\n    assert nums[i] == expectedNums[i];\n}\n</pre>\n\n<p>If all assertions pass, then your solution will be <strong>accepted</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,1,2]\n<strong>Output:</strong> 2, nums = [1,2,_]\n<strong>Explanation:</strong> Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [0,0,1,1,1,2,2,3,3,4]\n<strong>Output:</strong> 5, nums = [0,1,2,3,4,_,_,_,_,_]\n<strong>Explanation:</strong> Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 3 * 10<sup>4</sup></code></li>\n\t<li><code>-100 &lt;= nums[i] &lt;= 100</code></li>\n\t<li><code>nums</code> is sorted in <strong>non-decreasing</strong> order.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0026-remove-duplicates-from-sorted-array.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def removeDuplicates(self, nums):\n        u=sorted(set(nums))\n        for i in range(len(u)):\n            nums[i]=u[i]\n        return len(u)",
+          "lines": 6,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 27,
+      "paddedId": "0027",
+      "slug": "0027-remove-element",
+      "title": "Remove Element",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0027-remove-element",
+      "statementHtml": "<p>Given an integer array <code>nums</code> and an integer <code>val</code>, remove all occurrences of <code>val</code> in <code>nums</code> <a href=\"https://en.wikipedia.org/wiki/In-place_algorithm\" target=\"_blank\"><strong>in-place</strong></a>. The order of the elements may be changed. Then return <em>the number of elements in </em><code>nums</code><em> which are not equal to </em><code>val</code>.</p>\n\n<p>Consider the number of elements in <code>nums</code> which are not equal to <code>val</code> be <code>k</code>, to get accepted, you need to do the following things:</p>\n\n<ul>\n\t<li>Change the array <code>nums</code> such that the first <code>k</code> elements of <code>nums</code> contain the elements which are not equal to <code>val</code>. The remaining elements of <code>nums</code> are not important as well as the size of <code>nums</code>.</li>\n\t<li>Return <code>k</code>.</li>\n</ul>\n\n<p><strong>Custom Judge:</strong></p>\n\n<p>The judge will test your solution with the following code:</p>\n\n<pre>\nint[] nums = [...]; // Input array\nint val = ...; // Value to remove\nint[] expectedNums = [...]; // The expected answer with correct length.\n                            // It is sorted with no values equaling val.\n\nint k = removeElement(nums, val); // Calls your implementation\n\nassert k == expectedNums.length;\nsort(nums, 0, k); // Sort the first k elements of nums\nfor (int i = 0; i &lt; actualLength; i++) {\n    assert nums[i] == expectedNums[i];\n}\n</pre>\n\n<p>If all assertions pass, then your solution will be <strong>accepted</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [3,2,2,3], val = 3\n<strong>Output:</strong> 2, nums = [2,2,_,_]\n<strong>Explanation:</strong> Your function should return k = 2, with the first two elements of nums being 2.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [0,1,2,2,3,0,4,2], val = 2\n<strong>Output:</strong> 5, nums = [0,1,4,0,3,_,_,_]\n<strong>Explanation:</strong> Your function should return k = 5, with the first five elements of nums containing 0, 0, 1, 3, and 4.\nNote that the five elements can be returned in any order.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= nums.length &lt;= 100</code></li>\n\t<li><code>0 &lt;= nums[i] &lt;= 50</code></li>\n\t<li><code>0 &lt;= val &lt;= 100</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0027-remove-element.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def removeElement(self, nums, val):\n        while val in nums:\n            nums.remove(val)\n        return len(nums)",
+          "lines": 5,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0027-remove-element/0027-remove-element.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 28,
+      "paddedId": "0028",
+      "slug": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "title": "Find the Index of the First Occurrence in a String",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "statementHtml": "<p>Given two strings <code>needle</code> and <code>haystack</code>, return the index of the first occurrence of <code>needle</code> in <code>haystack</code>, or <code>-1</code> if <code>needle</code> is not part of <code>haystack</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> haystack = &quot;sadbutsad&quot;, needle = &quot;sad&quot;\n<strong>Output:</strong> 0\n<strong>Explanation:</strong> &quot;sad&quot; occurs at index 0 and 6.\nThe first occurrence is at index 0, so we return 0.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> haystack = &quot;leetcode&quot;, needle = &quot;leeto&quot;\n<strong>Output:</strong> -1\n<strong>Explanation:</strong> &quot;leeto&quot; did not occur in &quot;leetcode&quot;, so we return -1.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= haystack.length, needle.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>haystack</code> and <code>needle</code> consist of only lowercase English characters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def strStr(self, haystack, needle):\n        return haystack.find(needle)",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 49,
+      "paddedId": "0049",
+      "slug": "0049-group-anagrams",
+      "title": "Group Anagrams",
+      "difficulty": "Medium",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Array",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0049-group-anagrams",
+      "statementHtml": "<p>Given an array of strings <code>strs</code>, group the <span data-keyword=\"anagram\">anagrams</span> together. You can return the answer in <strong>any order</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">strs = [&quot;eat&quot;,&quot;tea&quot;,&quot;tan&quot;,&quot;ate&quot;,&quot;nat&quot;,&quot;bat&quot;]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[[&quot;bat&quot;],[&quot;nat&quot;,&quot;tan&quot;],[&quot;ate&quot;,&quot;eat&quot;,&quot;tea&quot;]]</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>There is no string in strs that can be rearranged to form <code>&quot;bat&quot;</code>.</li>\n\t<li>The strings <code>&quot;nat&quot;</code> and <code>&quot;tan&quot;</code> are anagrams as they can be rearranged to form each other.</li>\n\t<li>The strings <code>&quot;ate&quot;</code>, <code>&quot;eat&quot;</code>, and <code>&quot;tea&quot;</code> are anagrams as they can be rearranged to form each other.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">strs = [&quot;&quot;]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[[&quot;&quot;]]</span></p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">strs = [&quot;a&quot;]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[[&quot;a&quot;]]</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= strs.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>0 &lt;= strs[i].length &lt;= 100</code></li>\n\t<li><code>strs[i]</code> consists of lowercase English letters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0049-group-anagrams.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "from collections import defaultdict\n\nclass Solution(object):\n    def groupAnagrams(self, strs):\n        \n        groups = defaultdict(list)\n        \n        for word in strs:\n            groups[\"\".join(sorted(word))].append(word)\n        \n        return list(groups.values())",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0049-group-anagrams/0049-group-anagrams.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 53,
+      "paddedId": "0053",
+      "slug": "0053-maximum-subarray",
+      "title": "Maximum Subarray",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0053-maximum-subarray",
+      "statementHtml": "<p>Given an integer array <code>nums</code>, find the <span data-keyword=\"subarray-nonempty\">subarray</span> with the largest sum, and return <em>its sum</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [-2,1,-3,4,-1,2,1,-5,4]\n<strong>Output:</strong> 6\n<strong>Explanation:</strong> The subarray [4,-1,2,1] has the largest sum 6.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1]\n<strong>Output:</strong> 1\n<strong>Explanation:</strong> The subarray [1] has the largest sum 1.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [5,4,-1,7,8]\n<strong>Output:</strong> 23\n<strong>Explanation:</strong> The subarray [5,4,-1,7,8] has the largest sum 23.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>-10<sup>4</sup> &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> If you have figured out the <code>O(n)</code> solution, try coding another solution using the <strong>divide and conquer</strong> approach, which is more subtle.</p>",
+      "solutions": [
+        {
+          "filename": "0053-maximum-subarray.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def maxSubArray(self, nums):\n\n         #  Kadane's Algorithm\n\n        c=nums[0]\n        b=nums[0]\n\n        for i in range(1, len(nums)):\n            n=nums[i]\n            c=max(n,c+n)\n            b=max(b,c)\n        return b",
+          "lines": 13,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0053-maximum-subarray/0053-maximum-subarray.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 66,
+      "paddedId": "0066",
+      "slug": "0066-plus-one",
+      "title": "Plus One",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Array"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0066-plus-one",
+      "statementHtml": "<p>You are given a <strong>large integer</strong> represented as an integer array <code>digits</code>, where each <code>digits[i]</code> is the <code>i<sup>th</sup></code> digit of the integer. The digits are ordered from most significant to least significant in left-to-right order. The large integer does not contain any leading <code>0</code>&#39;s.</p>\n\n<p>Increment the large integer by one and return <em>the resulting array of digits</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">digits = [1,2,3]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[1,2,4]</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The array represents the integer 123. Incrementing by one gives 123 + 1 = 124. The last digit is less than 9, so only it changes.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">digits = [4,3,2,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[4,3,2,2]</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The array represents the integer 4321. Incrementing by one gives 4321 + 1 = 4322. The leading digits are untouched.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">digits = [9,9,9,9]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[1,0,0,0,0]</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The array represents the integer 9999. Incrementing by one gives 9999 + 1 = 10000. Every 9 becomes 0 and carries one to the left, and the final carry adds a new leading 1, so the result is one digit longer.</p>\n</div>\n\n<p><strong class=\"example\">Example 4:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">digits = [9]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[1,0]</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p><strong>​​​​​​​</strong>The array represents the integer 9. Incrementing by one gives 9 + 1 = 10. This is the smallest case where the result is longer than the input.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= digits.length &lt;= 100</code></li>\n\t<li><code>0 &lt;= digits[i] &lt;= 9</code></li>\n\t<li><code>digits</code> does not contain any leading <code>0</code>&#39;s.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0066-plus-one.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def plusOne(self, digits):\n       \n        return list(map(int, str(int(''.join(map(str,digits)))+1)))",
+          "lines": 4,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0066-plus-one/0066-plus-one.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 88,
+      "paddedId": "0088",
+      "slug": "0088-merge-sorted-array",
+      "title": "Merge Sorted Array",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0088-merge-sorted-array",
+      "statementHtml": "<p>You are given two integer arrays <code>nums1</code> and <code>nums2</code>, sorted in <strong>non-decreasing order</strong>, and two integers <code>m</code> and <code>n</code>, representing the number of elements in <code>nums1</code> and <code>nums2</code> respectively.</p>\n\n<p><strong>Merge</strong> <code>nums1</code> and <code>nums2</code> into a single array sorted in <strong>non-decreasing order</strong>.</p>\n\n<p>The final sorted array should not be returned by the function, but instead be <em>stored inside the array </em><code>nums1</code>. To accommodate this, <code>nums1</code> has a length of <code>m + n</code>, where the first <code>m</code> elements denote the elements that should be merged, and the last <code>n</code> elements are set to <code>0</code> and should be ignored. <code>nums2</code> has a length of <code>n</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [1,2,3,0,0,0], m = 3, nums2 = [2,5,6], n = 3\n<strong>Output:</strong> [1,2,2,3,5,6]\n<strong>Explanation:</strong> The arrays we are merging are [1,2,3] and [2,5,6].\nThe result of the merge is [<u>1</u>,<u>2</u>,2,<u>3</u>,5,6] with the underlined elements coming from nums1.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [1], m = 1, nums2 = [], n = 0\n<strong>Output:</strong> [1]\n<strong>Explanation:</strong> The arrays we are merging are [1] and [].\nThe result of the merge is [1].\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [0], m = 0, nums2 = [1], n = 1\n<strong>Output:</strong> [1]\n<strong>Explanation:</strong> The arrays we are merging are [] and [1].\nThe result of the merge is [1].\nNote that because m = 0, there are no elements in nums1. The 0 is only there to ensure the merge result can fit in nums1.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>nums1.length == m + n</code></li>\n\t<li><code>nums2.length == n</code></li>\n\t<li><code>0 &lt;= m, n &lt;= 200</code></li>\n\t<li><code>1 &lt;= m + n &lt;= 200</code></li>\n\t<li><code>-10<sup>9</sup> &lt;= nums1[i], nums2[j] &lt;= 10<sup>9</sup></code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up: </strong>Can you come up with an algorithm that runs in <code>O(m + n)</code> time?</p>",
+      "solutions": [
+        {
+          "filename": "0088-merge-sorted-array.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def merge(self, nums1, m, nums2, n):\n        for i in range(n):\n            nums1[m+i]=nums2[i]\n        nums1.sort()",
+          "lines": 5,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0088-merge-sorted-array/0088-merge-sorted-array.py"
         }
       ],
       "languages": [
@@ -224,6 +458,33 @@
       ]
     },
     {
+      "id": 125,
+      "paddedId": "0125",
+      "slug": "0125-valid-palindrome",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0125-valid-palindrome",
+      "statementHtml": "<p>A phrase is a <strong>palindrome</strong> if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.</p>\n\n<p>Given a string <code>s</code>, return <code>true</code><em> if it is a <strong>palindrome</strong>, or </em><code>false</code><em> otherwise</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;A man, a plan, a canal: Panama&quot;\n<strong>Output:</strong> true\n<strong>Explanation:</strong> &quot;amanaplanacanalpanama&quot; is a palindrome.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;race a car&quot;\n<strong>Output:</strong> false\n<strong>Explanation:</strong> &quot;raceacar&quot; is not a palindrome.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot; &quot;\n<strong>Output:</strong> true\n<strong>Explanation:</strong> s is an empty string &quot;&quot; after removing non-alphanumeric characters.\nSince an empty string reads the same forward and backward, it is a palindrome.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 2 * 10<sup>5</sup></code></li>\n\t<li><code>s</code> consists only of printable ASCII characters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0125-valid-palindrome.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isPalindrome(self, s):\n        left, right = 0, len(s) - 1\n        \n        while left < right:\n            while left < right and not s[left].isalnum():\n                left += 1\n            while left < right and not s[right].isalnum():\n                right -= 1\n            if s[left].lower() != s[right].lower():\n                return False\n            left += 1\n            right -= 1\n        \n        return True",
+          "lines": 15,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0125-valid-palindrome/0125-valid-palindrome.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
       "id": 136,
       "paddedId": "0136",
       "slug": "0136-single-number",
@@ -244,6 +505,37 @@
           "code": "class Solution(object):\n    def singleNumber(self, nums):\n        return 2 * sum(set(nums)) - sum(nums)",
           "lines": 3,
           "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0136-single-number/0136-single-number.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 169,
+      "paddedId": "0169",
+      "slug": "0169-majority-element",
+      "title": "Majority Element",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Array",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0169-majority-element",
+      "statementHtml": "<p>Given an array <code>nums</code> of size <code>n</code>, return <em>the majority element</em>.</p>\n\n<p>The majority element is the element that appears more than <code>&lfloor;n / 2&rfloor;</code> times. You may assume that the majority element always exists in the array.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> nums = [3,2,3]\n<strong>Output:</strong> 3\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> nums = [2,2,1,1,1,2,2]\n<strong>Output:</strong> 2\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == nums.length</code></li>\n\t<li><code>1 &lt;= n &lt;= 5 * 10<sup>4</sup></code></li>\n\t<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n\t<li>The input is generated such that a majority element will exist in the array.</li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow-up:</strong> Could you solve the problem in linear time and in <code>O(1)</code> space?",
+      "solutions": [
+        {
+          "filename": "0169-majority-element.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def majorityElement(self, nums):\n        nums.sort()\n        return nums[len(nums)//2]",
+          "lines": 4,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0169-majority-element/0169-majority-element.py"
         }
       ],
       "languages": [
@@ -307,6 +599,61 @@
       ]
     },
     {
+      "id": 205,
+      "paddedId": "0205",
+      "slug": "0205-isomorphic-strings",
+      "title": "Isomorphic Strings",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0205-isomorphic-strings",
+      "statementHtml": "<p>Given two strings <code>s</code> and <code>t</code>, <em>determine if they are isomorphic</em>.</p>\n\n<p>Two strings <code>s</code> and <code>t</code> are isomorphic if the characters in <code>s</code> can be replaced to get <code>t</code>.</p>\n\n<p>All occurrences of a character must be replaced with another character while preserving the order of characters. No two characters may map to the same character, but a character may map to itself.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;egg&quot;, t = &quot;add&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The strings <code>s</code> and <code>t</code> can be made identical by:</p>\n\n<ul>\n\t<li>Mapping <code>&#39;e&#39;</code> to <code>&#39;a&#39;</code>.</li>\n\t<li>Mapping <code>&#39;g&#39;</code> to <code>&#39;d&#39;</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;f11&quot;, t = &quot;b23&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The strings <code>s</code> and <code>t</code> can not be made identical as <code>&#39;1&#39;</code> needs to be mapped to both <code>&#39;2&#39;</code> and <code>&#39;3&#39;</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;paper&quot;, t = &quot;title&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 5 * 10<sup>4</sup></code></li>\n\t<li><code>t.length == s.length</code></li>\n\t<li><code>s</code> and <code>t</code> consist of any valid ascii character.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0205-isomorphic-strings.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isIsomorphic(self, s, t):\n            return len(set(s)) == len(set(t)) == len(set(zip(s, t)))",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0205-isomorphic-strings/0205-isomorphic-strings.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 217,
+      "paddedId": "0217",
+      "slug": "0217-contains-duplicate",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Array",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0217-contains-duplicate",
+      "statementHtml": "<p>Given an integer array <code>nums</code>, return <code>true</code> if any value appears <strong>at least twice</strong> in the array, and return <code>false</code> if every element is distinct.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,2,3,1]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The element 1 occurs at the indices 0 and 3.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,2,3,4]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>All elements are distinct.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,1,1,3,3,4,3,2,4,2]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0217-contains-duplicate.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def containsDuplicate(self, nums):\n         return len(set(nums)) != len(nums)",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0217-contains-duplicate/0217-contains-duplicate.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
       "id": 231,
       "paddedId": "0231",
       "slug": "0231-power-of-two",
@@ -328,6 +675,61 @@
           "code": "class Solution(object):\n    def isPowerOfTwo(self, n):\n        if n==0:\n            return False\n        return n&(n-1)==0",
           "lines": 5,
           "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0231-power-of-two/0231-power-of-two.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 238,
+      "paddedId": "0238",
+      "slug": "0238-product-of-array-except-self",
+      "title": "Product of Array Except Self",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0238-product-of-array-except-self",
+      "statementHtml": "<p>Given an integer array <code>nums</code>, return <em>an array</em> <code>answer</code> <em>such that</em> <code>answer[i]</code> <em>is equal to the product of all the elements of</em> <code>nums</code> <em>except</em> <code>nums[i]</code>.</p>\n\n<p>The product of any prefix or suffix of <code>nums</code> is <strong>guaranteed</strong> to fit in a <strong>32-bit</strong> integer.</p>\n\n<p>You must write an algorithm that runs in&nbsp;<code>O(n)</code>&nbsp;time and without using the division operation.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> nums = [1,2,3,4]\n<strong>Output:</strong> [24,12,8,6]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> nums = [-1,1,0,-3,3]\n<strong>Output:</strong> [0,0,9,0,0]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>2 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>-30 &lt;= nums[i] &lt;= 30</code></li>\n\t<li>The input is generated such that <code>answer[i]</code> is <strong>guaranteed</strong> to fit in a <strong>32-bit</strong> integer.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong>&nbsp;Can you solve the problem in <code>O(1)</code>&nbsp;extra&nbsp;space complexity? (The output array <strong>does not</strong> count as extra space for space complexity analysis.)</p>",
+      "solutions": [
+        {
+          "filename": "0238-product-of-array-except-self.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def productExceptSelf(self, nums):\n        \n        n = len(nums)\n        answer = [1] * n\n        \n        left = 1\n        for i in range(n):\n            answer[i] = left\n            left *= nums[i]\n        \n        right = 1\n        for i in range(n-1, -1, -1):\n            answer[i] *= right\n            right *= nums[i]\n        \n        return answer",
+          "lines": 17,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0238-product-of-array-except-self/0238-product-of-array-except-self.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 242,
+      "paddedId": "0242",
+      "slug": "0242-valid-anagram",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0242-valid-anagram",
+      "statementHtml": "<p>Given two strings <code>s</code> and <code>t</code>, return <code>true</code> if <code>t</code> is an <span data-keyword=\"anagram\">anagram</span> of <code>s</code>, and <code>false</code> otherwise.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;anagram&quot;, t = &quot;nagaram&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;rat&quot;, t = &quot;car&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length, t.length &lt;= 5 * 10<sup>4</sup></code></li>\n\t<li><code>s</code> and <code>t</code> consist of lowercase English letters.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> What if the inputs contain Unicode characters? How would you adapt your solution to such a case?</p>",
+      "solutions": [
+        {
+          "filename": "0242-valid-anagram.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isAnagram(self, s, t):\n        return sorted(s)==sorted(t)",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0242-valid-anagram/0242-valid-anagram.py"
         }
       ],
       "languages": [
@@ -394,6 +796,60 @@
       ]
     },
     {
+      "id": 283,
+      "paddedId": "0283",
+      "slug": "0283-move-zeroes",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0283-move-zeroes",
+      "statementHtml": "<p>Given an integer array <code>nums</code>, move all <code>0</code>&#39;s to the end of it while maintaining the relative order of the non-zero elements.</p>\n\n<p><strong>Note</strong> that you must do this in-place without making a copy of the array.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> nums = [0,1,0,3,12]\n<strong>Output:</strong> [1,3,12,0,0]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> nums = [0]\n<strong>Output:</strong> [0]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>-2<sup>31</sup> &lt;= nums[i] &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> Could you minimize the total number of operations done?",
+      "solutions": [
+        {
+          "filename": "0283-move-zeroes.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def moveZeroes(self, nums):\n        nums.sort(key=lambda x: x == 0)",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0283-move-zeroes/0283-move-zeroes.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 290,
+      "paddedId": "0290",
+      "slug": "0290-word-pattern",
+      "title": "Word Pattern",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/word-pattern",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0290-word-pattern",
+      "statementHtml": "<p>Given a <code>pattern</code> and a string <code>s</code>, find if <code>s</code>&nbsp;follows the same pattern.</p>\n\n<p>Here <b>follow</b> means a full match, such that there is a bijection between a letter in <code>pattern</code> and a <b>non-empty</b> word in <code>s</code>. Specifically:</p>\n\n<ul>\n\t<li>Each letter in <code>pattern</code> maps to <strong>exactly</strong> one unique word in <code>s</code>.</li>\n\t<li>Each unique word in <code>s</code> maps to <strong>exactly</strong> one letter in <code>pattern</code>.</li>\n\t<li>No two letters map to the same word, and no two words map to the same letter.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">pattern = &quot;abba&quot;, s = &quot;dog cat cat dog&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The bijection can be established as:</p>\n\n<ul>\n\t<li><code>&#39;a&#39;</code> maps to <code>&quot;dog&quot;</code>.</li>\n\t<li><code>&#39;b&#39;</code> maps to <code>&quot;cat&quot;</code>.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">pattern = &quot;abba&quot;, s = &quot;dog cat cat fish&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">pattern = &quot;aaaa&quot;, s = &quot;dog cat cat dog&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= pattern.length &lt;= 300</code></li>\n\t<li><code>pattern</code> contains only lower-case English letters.</li>\n\t<li><code>1 &lt;= s.length &lt;= 3000</code></li>\n\t<li><code>s</code> contains only lowercase English letters and spaces <code>&#39; &#39;</code>.</li>\n\t<li><code>s</code> <strong>does not contain</strong> any leading or trailing spaces.</li>\n\t<li>All the words in <code>s</code> are separated by a <strong>single space</strong>.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0290-word-pattern.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def wordPattern(self, pattern, s):\n        words = s.split()\n        return (len(words) == len(pattern) and\n                len(set(pattern)) == len(set(words)) == len(set(zip(pattern, words))))",
+          "lines": 5,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0290-word-pattern/0290-word-pattern.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
       "id": 344,
       "paddedId": "0344",
       "slug": "0344-reverse-string",
@@ -414,6 +870,179 @@
           "code": "class Solution(object):\n    def reverseString(self, s):\n        s.reverse()",
           "lines": 3,
           "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0344-reverse-string/0344-reverse-string.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 349,
+      "paddedId": "0349",
+      "slug": "0349-intersection-of-two-arrays",
+      "title": "Intersection of Two Arrays",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0349-intersection-of-two-arrays",
+      "statementHtml": "<p>Given two integer arrays <code>nums1</code> and <code>nums2</code>, return <em>an array of their <span data-keyword=\"array-intersection\">intersection</span></em>. Each element in the result must be <strong>unique</strong> and you may return the result in <strong>any order</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [1,2,2,1], nums2 = [2,2]\n<strong>Output:</strong> [2]\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [4,9,5], nums2 = [9,4,9,8,4]\n<strong>Output:</strong> [9,4]\n<strong>Explanation:</strong> [4,9] is also accepted.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums1.length, nums2.length &lt;= 1000</code></li>\n\t<li><code>0 &lt;= nums1[i], nums2[i] &lt;= 1000</code></li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0349-intersection-of-two-arrays.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def intersection(self, nums1, nums2):\n        return list(set(nums1) & set(nums2))",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 350,
+      "paddedId": "0350",
+      "slug": "0350-intersection-of-two-arrays-ii",
+      "title": "Intersection of Two Arrays II",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0350-intersection-of-two-arrays-ii",
+      "statementHtml": "<p>Given two integer arrays <code>nums1</code> and <code>nums2</code>, return <em>an array of their intersection</em>. Each element in the result must appear as many times as it shows in both arrays and you may return the result in <strong>any order</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [1,2,2,1], nums2 = [2,2]\n<strong>Output:</strong> [2,2]\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [4,9,5], nums2 = [9,4,9,8,4]\n<strong>Output:</strong> [4,9]\n<strong>Explanation:</strong> [9,4] is also accepted.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums1.length, nums2.length &lt;= 1000</code></li>\n\t<li><code>0 &lt;= nums1[i], nums2[i] &lt;= 1000</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong></p>\n\n<ul>\n\t<li>What if the given array is already sorted? How would you optimize your algorithm?</li>\n\t<li>What if <code>nums1</code>&#39;s size is small compared to <code>nums2</code>&#39;s size? Which algorithm is better?</li>\n\t<li>What if elements of <code>nums2</code> are stored on disk, and the memory is limited such that you cannot load all elements into the memory at once?</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0350-intersection-of-two-arrays-ii.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "from collections import Counter\n\nclass Solution(object):\n    def intersect(self, nums1, nums2):\n        \n        count = Counter(nums1) & Counter(nums2)\n        return list(count.elements())",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 383,
+      "paddedId": "0383",
+      "slug": "0383-ransom-note",
+      "title": "Ransom Note",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/description/",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0383-ransom-note",
+      "statementHtml": "<p>Given two strings <code>ransomNote</code> and <code>magazine</code>, return <code>true</code><em> if </em><code>ransomNote</code><em> can be constructed by using the letters from </em><code>magazine</code><em> and </em><code>false</code><em> otherwise</em>.</p>\n\n<p>Each letter in <code>magazine</code> can only be used once in <code>ransomNote</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> ransomNote = \"a\", magazine = \"b\"\n<strong>Output:</strong> false\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> ransomNote = \"aa\", magazine = \"ab\"\n<strong>Output:</strong> false\n</pre><p><strong class=\"example\">Example 3:</strong></p>\n<pre><strong>Input:</strong> ransomNote = \"aa\", magazine = \"aab\"\n<strong>Output:</strong> true\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= ransomNote.length, magazine.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>ransomNote</code> and <code>magazine</code> consist of lowercase English letters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0383-ransom-note.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def canConstruct(self, ransomNote, magazine):\n        count = {}\n        for ch in magazine:\n            count[ch] = count.get(ch, 0) + 1\n        for ch in ransomNote:\n            if count.get(ch, 0) == 0:\n                return False\n            count[ch] -= 1\n        return True",
+          "lines": 10,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0383-ransom-note/0383-ransom-note.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 387,
+      "paddedId": "0387",
+      "slug": "0387-first-unique-character-in-a-string",
+      "title": "First Unique Character in a String",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Counting",
+        "Queue"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0387-first-unique-character-in-a-string",
+      "statementHtml": "<p>Given a string <code>s</code>, find the <strong>first</strong> non-repeating character in it and return its index. If it <strong>does not</strong> exist, return <code>-1</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;leetcode&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The character <code>&#39;l&#39;</code> at index 0 is the first character that does not occur at any other index.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;loveleetcode&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;aabb&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">-1</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>s</code> consists of only lowercase English letters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0387-first-unique-character-in-a-string.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "from collections import Counter\n\nclass Solution(object):\n    def firstUniqChar(self, s):\n        count = Counter(s)\n        for i, ch in enumerate(s):\n            if count[ch] == 1:\n                return i\n        return -1",
+          "lines": 9,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 392,
+      "paddedId": "0392",
+      "slug": "0392-is-subsequence",
+      "title": "Is Subsequence",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers",
+        "Dynamic Programming"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0392-is-subsequence",
+      "statementHtml": "<p>Given two strings <code>s</code> and <code>t</code>, return <code>true</code><em> if </em><code>s</code><em> is a <strong>subsequence</strong> of </em><code>t</code><em>, or </em><code>false</code><em> otherwise</em>.</p>\n\n<p>A <strong>subsequence</strong> of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., <code>&quot;ace&quot;</code> is a subsequence of <code>&quot;<u>a</u>b<u>c</u>d<u>e</u>&quot;</code> while <code>&quot;aec&quot;</code> is not).</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> s = \"abc\", t = \"ahbgdc\"\n<strong>Output:</strong> true\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> s = \"axc\", t = \"ahbgdc\"\n<strong>Output:</strong> false\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= s.length &lt;= 100</code></li>\n\t<li><code>0 &lt;= t.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>s</code> and <code>t</code> consist only of lowercase English letters.</li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> Suppose there are lots of incoming <code>s</code>, say <code>s<sub>1</sub>, s<sub>2</sub>, ..., s<sub>k</sub></code> where <code>k &gt;= 10<sup>9</sup></code>, and you want to check one by one to see if <code>t</code> has its subsequence. In this scenario, how would you change your code?",
+      "solutions": [
+        {
+          "filename": "0392-is-subsequence.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def isSubsequence(self, s, t):\n        it = iter(t)\n        return all(ch in it for ch in s)",
+          "lines": 4,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0392-is-subsequence/0392-is-subsequence.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 409,
+      "paddedId": "0409",
+      "slug": "0409-longest-palindrome",
+      "title": "Longest Palindrome",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Greedy"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0409-longest-palindrome",
+      "statementHtml": "<p>Given a string <code>s</code> which consists of lowercase or uppercase letters, return the length of the <strong>longest <span data-keyword=\"palindrome-string\">palindrome</span></strong>&nbsp;that can be built with those letters.</p>\n\n<p>Letters are <strong>case sensitive</strong>, for example, <code>&quot;Aa&quot;</code> is not considered a palindrome.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;abccccdd&quot;\n<strong>Output:</strong> 7\n<strong>Explanation:</strong> One longest palindrome that can be built is &quot;dccaccd&quot;, whose length is 7.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;a&quot;\n<strong>Output:</strong> 1\n<strong>Explanation:</strong> The longest palindrome that can be built is &quot;a&quot;, whose length is 1.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 2000</code></li>\n\t<li><code>s</code> consists of lowercase <strong>and/or</strong> uppercase English&nbsp;letters only.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0409-longest-palindrome.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "from collections import Counter\nclass Solution(object):\n    def longestPalindrome(self, s):\n        o=0\n        for c in Counter(s).values():\n            if c%2==1:\n                o+=1\n        if o==0:\n            return len(s)\n        return len(s)-o+1",
+          "lines": 10,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0409-longest-palindrome/0409-longest-palindrome.py"
         }
       ],
       "languages": [
@@ -449,6 +1078,139 @@
       ]
     },
     {
+      "id": 414,
+      "paddedId": "0414",
+      "slug": "0414-third-maximum-number",
+      "title": "Third Maximum Number",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0414-third-maximum-number",
+      "statementHtml": "<p>You are given an integer array <code>nums</code>.</p>\n\n<p>Return the <strong>third distinct maximum</strong> number in this array. If the third <strong>maximum</strong> does not exist, return the <strong>maximum</strong> number.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [3,2,1]\n<strong>Output:</strong> 1\n<strong>Explanation:</strong>\nThe first distinct maximum is 3.\nThe second distinct maximum is 2.\nThe third distinct maximum is 1.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2]\n<strong>Output:</strong> 2\n<strong>Explanation:</strong>\nThe first distinct maximum is 2.\nThe second distinct maximum is 1.\nThe third distinct maximum does not exist, so the maximum (2) is returned instead.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,2,3,1]\n<strong>Output:</strong> 1\n<strong>Explanation:</strong>\nThe first distinct maximum is 3.\nThe second distinct maximum is 2 (both 2&#39;s are counted together since they have the same value).\nThe third distinct maximum is 1.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>-2<sup>31</sup> &lt;= nums[i] &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> Can you find an <code>O(n)</code> solution?",
+      "solutions": [
+        {
+          "filename": "0414-third-maximum-number.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def thirdMax(self, nums):\n        u=sorted(set(nums))\n        if len(u)>=3:\n            return u[-3]\n        return u[-1]",
+          "lines": 6,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0414-third-maximum-number/0414-third-maximum-number.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 448,
+      "paddedId": "0448",
+      "slug": "0448-find-all-numbers-disappeared-in-an-array",
+      "title": "Find All Numbers Disappeared in an Array",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Array"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0448-find-all-numbers-disappeared-in-an-array",
+      "statementHtml": "<p>Given an array <code>nums</code> of <code>n</code> integers where <code>nums[i]</code> is in the range <code>[1, n]</code>, return <em>an array of all the integers in the range</em> <code>[1, n]</code> <em>that do not appear in</em> <code>nums</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> nums = [4,3,2,7,8,2,3,1]\n<strong>Output:</strong> [5,6]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> nums = [1,1]\n<strong>Output:</strong> [2]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == nums.length</code></li>\n\t<li><code>1 &lt;= n &lt;= 10<sup>5</sup></code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= n</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> Could you do it without extra space and in <code>O(n)</code> runtime? You may assume the returned list does not count as extra space.</p>",
+      "solutions": [
+        {
+          "filename": "0448-find-all-numbers-disappeared-in-an-array.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def findDisappearedNumbers(self, nums):\n        n = len(nums)\n        for i in range(n):\n            while nums[i] != nums[nums[i] - 1]:\n                nums[nums[i] - 1], nums[i] = nums[i], nums[nums[i] - 1]\n        \n        return [i + 1 for i in range(n) if nums[i] != i + 1]",
+          "lines": 8,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 485,
+      "paddedId": "0485",
+      "slug": "0485-max-consecutive-ones",
+      "title": "Max Consecutive Ones",
+      "difficulty": "Easy",
+      "topics": [
+        "Array"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0485-max-consecutive-ones",
+      "statementHtml": "<p>Given a binary array <code>nums</code>, return <em>the maximum number of consecutive </em><code>1</code><em>&#39;s in the array</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,1,0,1,1,1]\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> The first two digits or the last three digits are consecutive 1s. The maximum number of consecutive 1s is 3.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,0,1,1,0,1]\n<strong>Output:</strong> 2\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>nums[i]</code> is either <code>0</code> or <code>1</code>.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0485-max-consecutive-ones.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def findMaxConsecutiveOnes(self, nums):\n        c=0\n        m=0\n        for i in range(len(nums)):\n            if nums[i]==1:\n                c+=1\n            else:\n                c=0\n            m=max(m,c)    \n        return m",
+          "lines": 11,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0485-max-consecutive-ones/0485-max-consecutive-ones.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 557,
+      "paddedId": "0557",
+      "slug": "0557-reverse-words-in-a-string-iii",
+      "title": "Reverse Words in a String III",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0557-reverse-words-in-a-string-iii",
+      "statementHtml": "<p>Given a string <code>s</code>, reverse the order of characters in each word within a sentence while still preserving whitespace and initial word order.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;Let&#39;s take LeetCode contest&quot;\n<strong>Output:</strong> &quot;s&#39;teL ekat edoCteeL tsetnoc&quot;\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;Mr Ding&quot;\n<strong>Output:</strong> &quot;rM gniD&quot;\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 5 * 10<sup>4</sup></code></li>\n\t<li><code>s</code> contains printable <strong>ASCII</strong> characters.</li>\n\t<li><code>s</code> does not contain any leading or trailing spaces.</li>\n\t<li>There is <strong>at least one</strong> word in <code>s</code>.</li>\n\t<li>All the words in <code>s</code> are separated by a single space.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0557-reverse-words-in-a-string-iii.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def reverseWords(self, s):\n        words = s.split(\" \")\n        r=[]\n        for w in words:\n            r.append(w[::-1])\n        return \" \".join(r)",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 709,
+      "paddedId": "0709",
+      "slug": "0709-to-lower-case",
+      "title": "To Lower Case",
+      "difficulty": "Easy",
+      "topics": [
+        "String"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/to-lower-case",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0709-to-lower-case",
+      "statementHtml": "<p>Given a string <code>s</code>, return <em>the string after replacing every uppercase letter with the same lowercase letter</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;Hello&quot;\n<strong>Output:</strong> &quot;hello&quot;\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;here&quot;\n<strong>Output:</strong> &quot;here&quot;\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;LOVELY&quot;\n<strong>Output:</strong> &quot;lovely&quot;\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 100</code></li>\n\t<li><code>s</code> consists of printable ASCII characters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0709-to-lower-case.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def toLowerCase(self, s):\n        return s.lower()",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0709-to-lower-case/0709-to-lower-case.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
       "id": 724,
       "paddedId": "0724",
       "slug": "0724-find-pivot-index",
@@ -466,6 +1228,59 @@
           "code": "class Solution(object):\n    def pivotIndex(self, nums):\n        for i in range(len(nums)):\n            if sum(nums[:i]) == sum(nums[i+1:]):\n                return i\n        \n        return -1",
           "lines": 7,
           "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0724-find-pivot-index/0724-find-pivot-index.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 771,
+      "paddedId": "0771",
+      "slug": "0771-jewels-and-stones",
+      "title": "Jewels and Stones",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/jewels-and-stones",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/0771-jewels-and-stones",
+      "statementHtml": "<p>You&#39;re given strings <code>jewels</code> representing the types of stones that are jewels, and <code>stones</code> representing the stones you have. Each character in <code>stones</code> is a type of stone you have. You want to know how many of the stones you have are also jewels.</p>\n\n<p>Letters are case sensitive, so <code>&quot;a&quot;</code> is considered a different type of stone from <code>&quot;A&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> jewels = \"aA\", stones = \"aAAbbbb\"\n<strong>Output:</strong> 3\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> jewels = \"z\", stones = \"ZZ\"\n<strong>Output:</strong> 0\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;=&nbsp;jewels.length, stones.length &lt;= 50</code></li>\n\t<li><code>jewels</code> and <code>stones</code> consist of only English letters.</li>\n\t<li>All the characters of&nbsp;<code>jewels</code> are <strong>unique</strong>.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "0771-jewels-and-stones.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def numJewelsInStones(self, jewels, stones):\n        c=0\n        for i in stones:\n            if i in jewels:\n                c+=1\n        return c",
+          "lines": 7,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/0771-jewels-and-stones/0771-jewels-and-stones.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1108,
+      "paddedId": "1108",
+      "slug": "1108-defanging-an-ip-address",
+      "title": "Defanging an IP Address",
+      "difficulty": "Easy",
+      "topics": [
+        "String"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/defanging-an-ip-address",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1108-defanging-an-ip-address",
+      "statementHtml": "<p>Given a valid (IPv4) IP <code>address</code>, return a defanged version of that IP address.</p>\n\n<p>A <em>defanged&nbsp;IP address</em>&nbsp;replaces every period <code>&quot;.&quot;</code> with <code>&quot;[.]&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> address = \"1.1.1.1\"\n<strong>Output:</strong> \"1[.]1[.]1[.]1\"\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> address = \"255.100.50.0\"\n<strong>Output:</strong> \"255[.]100[.]50[.]0\"\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li>The given <code>address</code> is a valid IPv4 address.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1108-defanging-an-ip-address.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def defangIPaddr(self, address):\n        return address.replace(\".\",\"[.]\")",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1108-defanging-an-ip-address/1108-defanging-an-ip-address.py"
         }
       ],
       "languages": [
@@ -686,6 +1501,32 @@
       ]
     },
     {
+      "id": 1678,
+      "paddedId": "1678",
+      "slug": "1678-goal-parser-interpretation",
+      "title": "Goal Parser Interpretation",
+      "difficulty": "Easy",
+      "topics": [
+        "String"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/goal-parser-interpretation",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1678-goal-parser-interpretation",
+      "statementHtml": "<p>You own a <strong>Goal Parser</strong> that can interpret a string <code>command</code>. The <code>command</code> consists of an alphabet of <code>&quot;G&quot;</code>, <code>&quot;()&quot;</code> and/or <code>&quot;(al)&quot;</code> in some order. The Goal Parser will interpret <code>&quot;G&quot;</code> as the string <code>&quot;G&quot;</code>, <code>&quot;()&quot;</code> as the string <code>&quot;o&quot;</code>, and <code>&quot;(al)&quot;</code> as the string <code>&quot;al&quot;</code>. The interpreted strings are then concatenated in the original order.</p>\n\n<p>Given the string <code>command</code>, return <em>the <strong>Goal Parser</strong>&#39;s interpretation of </em><code>command</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> command = &quot;G()(al)&quot;\n<strong>Output:</strong> &quot;Goal&quot;\n<strong>Explanation:</strong>&nbsp;The Goal Parser interprets the command as follows:\nG -&gt; G\n() -&gt; o\n(al) -&gt; al\nThe final concatenated result is &quot;Goal&quot;.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> command = &quot;G()()()()(al)&quot;\n<strong>Output:</strong> &quot;Gooooal&quot;\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> command = &quot;(al)G(al)()()G&quot;\n<strong>Output:</strong> &quot;alGalooG&quot;\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= command.length &lt;= 100</code></li>\n\t<li><code>command</code> consists of <code>&quot;G&quot;</code>, <code>&quot;()&quot;</code>, and/or <code>&quot;(al)&quot;</code> in some order.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1678-goal-parser-interpretation.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def interpret(self, command):\n        return command.replace(\"()\",\"o\").replace(\"(al)\",\"al\")",
+          "lines": 3,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1678-goal-parser-interpretation/1678-goal-parser-interpretation.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
       "id": 1716,
       "paddedId": "1716",
       "slug": "1716-calculate-money-in-leetcode-bank",
@@ -732,6 +1573,33 @@
           "code": "class Solution(object):\n    def largestAltitude(self, gain):\n        a = [0]                   \n        \n        for g in gain:\n            a.append(a[-1] + g)  \n        \n        return max(a)",
           "lines": 8,
           "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1732-find-the-highest-altitude/1732-find-the-highest-altitude.py"
+        }
+      ],
+      "languages": [
+        "Python"
+      ]
+    },
+    {
+      "id": 1768,
+      "paddedId": "1768",
+      "slug": "1768-merge-strings-alternately",
+      "title": "Merge Strings Alternately",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers"
+      ],
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately",
+      "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/tree/main/1768-merge-strings-alternately",
+      "statementHtml": "<p>You are given two strings <code>word1</code> and <code>word2</code>. Merge the strings by adding letters in alternating order, starting with <code>word1</code>. If a string is longer than the other, append the additional letters onto the end of the merged string.</p>\n\n<p>Return <em>the merged string.</em></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> word1 = &quot;abc&quot;, word2 = &quot;pqr&quot;\n<strong>Output:</strong> &quot;apbqcr&quot;\n<strong>Explanation:</strong>&nbsp;The merged string will be merged as so:\nword1:  a   b   c\nword2:    p   q   r\nmerged: a p b q c r\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> word1 = &quot;ab&quot;, word2 = &quot;pqrs&quot;\n<strong>Output:</strong> &quot;apbqrs&quot;\n<strong>Explanation:</strong>&nbsp;Notice that as word2 is longer, &quot;rs&quot; is appended to the end.\nword1:  a   b \nword2:    p   q   r   s\nmerged: a p b q   r   s\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> word1 = &quot;abcd&quot;, word2 = &quot;pq&quot;\n<strong>Output:</strong> &quot;apbqcd&quot;\n<strong>Explanation:</strong>&nbsp;Notice that as word1 is longer, &quot;cd&quot; is appended to the end.\nword1:  a   b   c   d\nword2:    p   q \nmerged: a p b q c   d\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= word1.length, word2.length &lt;= 100</code></li>\n\t<li><code>word1</code> and <code>word2</code> consist of lowercase English letters.</li>\n</ul>",
+      "solutions": [
+        {
+          "filename": "1768-merge-strings-alternately.py",
+          "language": "Python",
+          "highlightLang": "python",
+          "code": "class Solution(object):\n    def mergeAlternately(self, word1, word2):\n        r=[]\n        for i in range(max(len(word1),len(word2))):\n            if i<len(word1):\n                r.append(word1[i])\n            if i<len(word2):\n                r.append(word2[i])\n        return \"\".join(r)",
+          "lines": 9,
+          "githubUrl": "https://github.com/KADHIRAVANEG/Problem-Solveing/blob/main/1768-merge-strings-alternately/1768-merge-strings-alternately.py"
         }
       ],
       "languages": [
