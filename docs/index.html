@@ -100,6 +100,7 @@
         </div>
 
         <div class="filter-group">
+          <button type="button" class="review-filter" id="review-filter" aria-pressed="false">★ Review list <span id="review-count">0</span></button>
           <select id="difficulty-filter" aria-label="Filter by difficulty">
             <option value="ALL">All difficulties</option>
             <option value="Easy">Easy</option>
@@ -123,6 +124,7 @@
         <table class="ledger" id="problems-table">
           <thead>
             <tr>
+              <th class="col-star"><span class="sr-only">Review</span></th>
               <th class="col-num">#</th>
               <th class="col-name">Problem</th>
               <th class="col-topics">Topics</th>
@@ -158,6 +160,7 @@
         <span class="diff-text" id="modal-diff">Easy</span>
       </div>
       <div class="modal-actions">
+        <button type="button" class="btn-nav modal-review" id="modal-review" aria-pressed="false">☆ Add to review</button>
         <button type="button" class="btn-nav" id="prev-btn" aria-label="Previous problem">Prev</button>
         <button type="button" class="btn-nav" id="next-btn" aria-label="Next problem">Next</button>
         <a class="btn-nav" id="modal-lc-link" href="#" target="_blank" rel="noopener noreferrer">LeetCode</a>
@@ -169,6 +172,8 @@
     <div class="modal-body">
       <div class="modal-statement">
         <div class="modal-topics" id="modal-topics"></div>
+        <label class="study-note-label" for="study-note">My study note</label>
+        <textarea id="study-note" class="study-note" rows="3" placeholder="What should you revisit about this problem?"></textarea>
         <div class="statement-prose" id="modal-statement"></div>
       </div>
 

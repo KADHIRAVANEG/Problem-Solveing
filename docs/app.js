@@ -10,6 +10,9 @@ const state = {
   difficulty: 'ALL',
   topic: 'ALL',
   language: 'ALL',
+  reviewOnly: false,
+  reviewed: new Set(JSON.parse(localStorage.getItem('ps-review') || '[]')),
+  notes: JSON.parse(localStorage.getItem('ps-notes') || '{}'),
   activeProblem: null,
   activeSolutionIdx: 0,
   theme: localStorage.getItem('ps-theme') || 'light',
@@ -24,6 +27,8 @@ const el = {
   statLangs: document.getElementById('stat-langs'),
   footerCount: document.getElementById('footer-count'),
   resultsCount: document.getElementById('results-count'),
+  reviewFilter: document.getElementById('review-filter'),
+  reviewCount: document.getElementById('review-count'),
 
   searchInput: document.getElementById('search-input'),
   diffFilter: document.getElementById('difficulty-filter'),
@@ -53,6 +58,8 @@ const el = {
   prevBtn: document.getElementById('prev-btn'),
   nextBtn: document.getElementById('next-btn'),
   closeBtn: document.getElementById('modal-close'),
+  modalReview: document.getElementById('modal-review'),
+  studyNote: document.getElementById('study-note'),
 
   hljsLight: document.getElementById('hljs-theme-light'),
   hljsDark: document.getElementById('hljs-theme-dark'),
@@ -103,11 +110,14 @@ function populateMetricsAndFilters() {
 
 function applyFilters() {
   const q = state.search.trim().toLowerCase();
+  el.reviewCount.textContent = state.reviewed.size;
+  el.reviewFilter.setAttribute('aria-pressed', String(state.reviewOnly));
 
   state.filtered = state.problems.filter((p) => {
     if (state.difficulty !== 'ALL' && p.difficulty !== state.difficulty) return false;
     if (state.topic !== 'ALL' && !p.topics.includes(state.topic)) return false;
     if (state.language !== 'ALL' && !p.languages.includes(state.language)) return false;
+    if (state.reviewOnly && !state.reviewed.has(p.slug)) return false;
 
     if (q) {
       const inId = String(p.id).includes(q) || p.paddedId.includes(q);
@@ -127,6 +137,9 @@ function renderTable() {
   if (state.filtered.length === 0) {
     el.table.hidden = true;
     el.emptyState.hidden = false;
+    el.emptyState.querySelector('p').textContent = state.reviewOnly && state.reviewed.size === 0
+      ? 'Your review list is empty. Star a problem to add it here.'
+      : 'No problems match your current filters.';
     return;
   }
 
@@ -140,6 +153,7 @@ function renderTable() {
       const extra = p.topics.length - visibleTopics.length;
       return `
         <tr data-slug="${escapeHtml(p.slug)}" tabindex="0">
+          <td class="col-star"><button type="button" class="star-btn ${state.reviewed.has(p.slug) ? 'is-starred' : ''}" data-star="${escapeHtml(p.slug)}" aria-label="${state.reviewed.has(p.slug) ? 'Remove' : 'Add'} ${escapeHtml(p.title)} ${state.reviewed.has(p.slug) ? 'from' : 'to'} review list" aria-pressed="${state.reviewed.has(p.slug)}">${state.reviewed.has(p.slug) ? '★' : '☆'}</button></td>
           <td class="col-num">${p.id}</td>
           <td class="col-name">${escapeHtml(p.title)}</td>
           <td class="col-topics">
@@ -162,6 +176,8 @@ function openProblem(slug, updateHash = true) {
 
   state.activeProblem = problem;
   state.activeSolutionIdx = 0;
+  updateModalReview();
+  el.studyNote.value = state.notes[slug] || '';
 
   el.modalNum.textContent = `#${problem.id}`;
   el.modalTitle.textContent = problem.title;
@@ -191,6 +207,20 @@ function openProblem(slug, updateHash = true) {
   if (updateHash) {
     history.replaceState(null, '', `#problem/${problem.slug}`);
   }
+}
+
+function updateModalReview() {
+  const marked = state.reviewed.has(state.activeProblem.slug);
+  el.modalReview.textContent = marked ? '★ In review list' : '☆ Add to review';
+  el.modalReview.setAttribute('aria-pressed', String(marked));
+}
+
+function toggleReview(slug) {
+  if (state.reviewed.has(slug)) state.reviewed.delete(slug);
+  else state.reviewed.add(slug);
+  localStorage.setItem('ps-review', JSON.stringify([...state.reviewed]));
+  applyFilters();
+  if (state.activeProblem?.slug === slug) updateModalReview();
 }
 
 function renderCodeTabs() {
@@ -244,6 +274,7 @@ function resetFilters() {
   state.difficulty = 'ALL';
   state.topic = 'ALL';
   state.language = 'ALL';
+  state.reviewOnly = false;
 
   el.searchInput.value = '';
   el.diffFilter.value = 'ALL';
@@ -253,6 +284,18 @@ function resetFilters() {
 }
 
 function bindEvents() {
+  el.studyNote.addEventListener('input', () => {
+    const slug = state.activeProblem?.slug;
+    if (!slug) return;
+    if (el.studyNote.value.trim()) state.notes[slug] = el.studyNote.value;
+    else delete state.notes[slug];
+    localStorage.setItem('ps-notes', JSON.stringify(state.notes));
+  });
+  el.reviewFilter.addEventListener('click', () => {
+    state.reviewOnly = !state.reviewOnly;
+    applyFilters();
+  });
+  el.modalReview.addEventListener('click', () => toggleReview(state.activeProblem.slug));
   el.themeToggle.addEventListener('click', () => {
     applyTheme(state.theme === 'light' ? 'dark' : 'light');
   });
@@ -285,11 +328,17 @@ function bindEvents() {
   });
 
   el.tbody.addEventListener('click', (e) => {
+    const star = e.target.closest('[data-star]');
+    if (star) {
+      toggleReview(star.dataset.star);
+      return;
+    }
     const row = e.target.closest('tr[data-slug]');
     if (row) openProblem(row.dataset.slug);
   });
 
   el.tbody.addEventListener('keydown', (e) => {
+    if (e.target.closest('[data-star]')) return;
     if (e.key === 'Enter' || e.key === ' ') {
       const row = e.target.closest('tr[data-slug]');
       if (row) {
