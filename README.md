@@ -42,6 +42,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | ------- |
 | [0001-two-sum](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0205-isomorphic-strings) |
@@ -63,6 +64,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0242-valid-anagram) |
@@ -88,6 +90,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
+| [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
@@ -179,6 +182,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
