@@ -59,6 +59,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0409-longest-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0771-jewels-and-stones) |
+| [1207-unique-number-of-occurrences](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1207-unique-number-of-occurrences) |
 ## String
 |  |
 | ------- |
@@ -110,6 +111,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0414-third-maximum-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0485-max-consecutive-ones) |
+| [1207-unique-number-of-occurrences](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1470-shuffle-the-array) |
