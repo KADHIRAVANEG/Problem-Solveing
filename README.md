@@ -44,6 +44,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0003-longest-substring-without-repeating-characters](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0205-isomorphic-strings) |
@@ -99,6 +100,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0066-plus-one](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
@@ -258,4 +260,8 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0219-contains-duplicate-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
