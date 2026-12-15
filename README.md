@@ -66,6 +66,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0020-valid-parentheses) |
@@ -138,6 +139,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -217,6 +219,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0392-is-subsequence) |
@@ -267,4 +270,8 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0128-longest-consecutive-sequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
