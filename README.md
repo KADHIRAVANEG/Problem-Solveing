@@ -14,6 +14,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0002-add-two-numbers) |
+| [0705-design-hashset](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0705-design-hashset) |
 ## Math
 |  |
 | ------- |
@@ -60,6 +61,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0409-longest-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0560-subarray-sum-equals-k) |
+| [0705-design-hashset](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0771-jewels-and-stones) |
 | [1207-unique-number-of-occurrences](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1207-unique-number-of-occurrences) |
 ## String
@@ -116,6 +118,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0560-subarray-sum-equals-k) |
+| [0705-design-hashset](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0705-design-hashset) |
 | [1207-unique-number-of-occurrences](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -274,4 +277,12 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0005-longest-palindromic-substring) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
