@@ -200,6 +200,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0374-guess-number-higher-or-lower](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0704-binary-search) |
 ## Sorting
 |  |
@@ -294,4 +295,8 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | ------- |
 | [0705-design-hashset](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0706-design-hashmap) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
