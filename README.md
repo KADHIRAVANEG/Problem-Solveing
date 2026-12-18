@@ -22,6 +22,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0002-add-two-numbers](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0258-add-digits) |
@@ -197,6 +198,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -299,4 +301,8 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0374-guess-number-higher-or-lower) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
