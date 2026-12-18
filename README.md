@@ -101,6 +101,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0066-plus-one) |
@@ -195,6 +196,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0350-intersection-of-two-arrays-ii) |
