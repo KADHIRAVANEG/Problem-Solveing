@@ -104,6 +104,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0014-longest-common-prefix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
@@ -200,6 +201,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
