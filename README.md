@@ -114,6 +114,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0136-single-number) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0219-contains-duplicate-ii) |
@@ -206,6 +207,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0069-sqrtx) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0350-intersection-of-two-arrays-ii) |
