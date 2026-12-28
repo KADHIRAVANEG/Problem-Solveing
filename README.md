@@ -134,6 +134,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0704-binary-search](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0706-design-hashmap) |
+| [0875-koko-eating-bananas](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0875-koko-eating-bananas) |
 | [1207-unique-number-of-occurrences](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -219,6 +220,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0367-valid-perfect-square](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0875-koko-eating-bananas) |
 ## Sorting
 |  |
 | ------- |
