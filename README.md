@@ -112,6 +112,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0053-maximum-subarray](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0128-longest-consecutive-sequence) |
@@ -162,6 +163,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0202-happy-number) |
@@ -225,6 +227,7 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0217-contains-duplicate) |
@@ -330,4 +333,12 @@ To enable the first deployment, open **Settings → Pages** in this repository a
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0319-bulb-switcher) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/KADHIRAVANEG/Problem-Solveing/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
